@@ -1,0 +1,50 @@
+
+/* Custom font-face declaration */
+@font-face {
+    font-family: 'Montserrat'; /* Font name */
+    src: url('../fonts/Montserrat-Regular.woff2'); /* Path to the font file */
+}
+
+/* Styles for the top notification bar */
+.top-notification-bar {
+    background: var(--bs-black); /* Black background color */
+    display: block; /* Ensures the bar takes a full row */
+}
+
+.top-notification-bar {
+    font-size: 12px; /* Font size for text in the bar */
+    font-style: normal; /* Normal font style */
+    font-weight: 400; /* Regular font weight */
+    line-height: normal; /* Default line height */
+}
+.top-notification-content {
+    padding-block: 14px;
+}
+.notification-text {
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+.top-notification-bar a {
+    font-weight: 500; /* Slightly bold font for links */
+    color: var(--bs-primary)
+}
+
+.top-notification-bar a:hover {
+    color: var(--bs-white)
+}
+
+.top-notification-bar .btn-close {
+    background-image: url('../img/close.png'); /* Image used for the close button */
+    background-repeat: no-repeat; /* Prevent background from repeating */
+    opacity: 1; /* Full opacity for the close button */
+}
+
+/* Styles for the header section */
+
+/* menu-icon */
+.menu-icon {
+    width: 42px; 
+    height: 42px;
+}

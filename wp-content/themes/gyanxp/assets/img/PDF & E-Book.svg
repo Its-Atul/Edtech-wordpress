@@ -1,0 +1,21 @@
+<svg width="181" height="181" viewBox="0 0 181 181" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_d_15_4)">
+<ellipse cx="90.4694" cy="80.418" rx="50.3401" ry="50" fill="#29B9E7"/>
+</g>
+<rect x="56.238" y="46.418" width="67.4558" height="67" fill="url(#pattern0_15_4)"/>
+<defs>
+<filter id="filter0_d_15_4" x="0.129272" y="0.417969" width="180.68" height="180" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="10"/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.212 0 0 0 0 0.238778 0 0 0 0 0.533333 0 0 0 0.06 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_15_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_15_4" result="shape"/>
+</filter>
+<pattern id="pattern0_15_4" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_15_4" transform="matrix(0.0103463 0 0 0.0104167 0.00337836 0)"/>
+</pattern>
+<image id="image0_15_4" width="96" height="96" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAACXBIWXMAAAsTAAALEwEAmpwYAAACsUlEQVR4nO3cO2sUUQCG4SFiEUEFI0IqbRR7BaNlGhsTsTEo/gHFX2Cziv/Aayo7Ky0svFSCpaDRTrZSxE4hmhAvIPGVxRHi7p5k1z17zmTnffqdM/N9M2dmh5kpCkmSJEmSJEmSJEkBwG7gCvAKWKE+VoCFctsnsuwgwEngS+4kKuAzMJsj/NXcW14hrSxmUk477vmdFpNMR+W8p+4aKQp4HRhcsJCigOVA0keKmgCmAhkspRi8q6JmyJWDBfxhAZmNVAHAOaCZ8L/FEnAfmKxSDlkGBo4Dv8jjOTBWhRyyDQzcJa+DVcgh28DAU/KarkIO2QbGAiygqMCOWMUjYDryekcdxwL6ZAGJggmxgETBhFhAhGCAi8D70PwLfAeeAPssIHIBwBy9ewNs8QiIW8Bj+nPMAiwgvtDuluAION3H3u8UFLuAFuAC8G6Dk/AjYG/RxqugALwM3RxT0KA8AhIFE2IBiYIJsYBEwYRYQKJgQiwgUTAhFhAO5kGggLNFROVjL90c+s/ldRVznZMMDNwKLPJhxHU+vM4zR5N1L2AutEzgDnBggGd3dgCngA+B5TcHWO+RKWB7xhc+Llclh6wDA5dI7xOws0o5ZBsY2Ao8I53VQV+sG0YOWQcG9gAvGb6fwPmq5pB1YGAbcLMMaRiasf5fjGQBfwH7gavAC+DjAIH/AN4C94AzramuiGSkC9gMLCAzC6hxAaHXVKeKmgCO5nxN1Re1M7+o7acKMn+qYKL8RIs6P9axa+gFlCXM+rmajlsbJ5KEv6aEmbL1ultMHn7bdNQo7+GEro5G0XK5zY1k045UD2vuSPpZsnhaV403gPFeCpiPOLD+Nb9R+GPAt7YfKZ6v6z5gYAGZC3AKGrrbvZwDxoHr3m6I/mftWk8nYUmSJEmSJEmSJKkYJb8BN67Gsw/TiFYAAAAASUVORK5CYII="/>
+</defs>
+</svg>
