@@ -45,3 +45,19 @@
 [22-Nov-2024 04:43:15 UTC] PHP Warning:  chmod(): Operation not permitted in /opt/lampp/htdocs/gyanXp/wp-admin/includes/class-wp-filesystem-direct.php on line 173
 [22-Nov-2024 04:43:15 UTC] PHP Warning:  chmod(): Operation not permitted in /opt/lampp/htdocs/gyanXp/wp-admin/includes/class-wp-filesystem-direct.php on line 173
 [22-Nov-2024 04:43:15 UTC] PHP Warning:  chmod(): Operation not permitted in /opt/lampp/htdocs/gyanXp/wp-admin/includes/class-wp-filesystem-direct.php on line 173
+[22-Nov-2024 05:12:05 UTC] PHP Warning:  mysqli_real_connect(): (HY000/2002): No such file or directory in /opt/lampp/htdocs/gyanXp/wp-includes/class-wpdb.php on line 1982
+[22-Nov-2024 09:45:06 UTC] Automatic updates starting...
+[22-Nov-2024 09:45:07 UTC]   Automatic plugin updates starting...
+[22-Nov-2024 09:45:07 UTC]   Automatic plugin updates complete.
+[22-Nov-2024 09:45:07 UTC] Automatic updates complete.
+[22-Nov-2024 09:57:53 UTC] PHP Deprecated:  Function the_block_template_skip_link is <strong>deprecated</strong> since version 6.4.0! Use wp_enqueue_block_template_skip_link() instead. in /opt/lampp/htdocs/gyanXp/wp-includes/functions.php on line 6114
+[22-Nov-2024 09:58:15 UTC] PHP Deprecated:  Function the_block_template_skip_link is <strong>deprecated</strong> since version 6.4.0! Use wp_enqueue_block_template_skip_link() instead. in /opt/lampp/htdocs/gyanXp/wp-includes/functions.php on line 6114
+[22-Nov-2024 09:58:31 UTC] PHP Deprecated:  Function the_block_template_skip_link is <strong>deprecated</strong> since version 6.4.0! Use wp_enqueue_block_template_skip_link() instead. in /opt/lampp/htdocs/gyanXp/wp-includes/functions.php on line 6114
+[23-Nov-2024 04:48:52 UTC] Automatic updates starting...
+[23-Nov-2024 04:48:53 UTC]   Automatic plugin updates starting...
+[23-Nov-2024 04:48:53 UTC]   Automatic plugin updates complete.
+[23-Nov-2024 04:48:53 UTC] Automatic updates complete.
+[23-Nov-2024 09:32:01 UTC] Automatic updates starting...
+[23-Nov-2024 09:32:02 UTC]   Automatic plugin updates starting...
+[23-Nov-2024 09:32:02 UTC]   Automatic plugin updates complete.
+[23-Nov-2024 09:32:03 UTC] Automatic updates complete.

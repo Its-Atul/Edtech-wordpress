@@ -2,9 +2,9 @@
 class Bootstrap_5_Mega_Menu_Walker extends Walker_Nav_Menu {
     public function start_lvl( &$output, $depth = 0, $args = null ) {
         if ($depth === 0 && $args->walker->has_children) {
-            $output .= '<div class="dropdown-menu p-4 w-100"><div class="row">';
+            $output .= '<div class="dropdown-menu menu-list p-4 w-100"><div class="row">';
         } elseif ($depth === 0) {
-            $output .= '<div class="dropdown-menu p-4"><div class="row">';
+            $output .= '<div class="dropdown-menu menu-list p-4"><div class="row">';
         }
     }
 
@@ -27,7 +27,7 @@ class Bootstrap_5_Mega_Menu_Walker extends Walker_Nav_Menu {
         // Level 0 - Check if it has children
         if ($depth === 0 && $args->walker->has_children) {
             $output .= '<li class="nav-item">';
-            $output .= '<a class="nav-link dropdown-toggle" href="' . esc_url($item->url) . '" id="menu-item-' . $item->ID . '" role="button" data-bs-toggle="dropdown" aria-expanded="false">';
+            $output .= '<a class="nav-link dropdown-list" href="' . esc_url($item->url) . '" id="menu-item-' . $item->ID . '" role="button" data-bs-toggle="dropdown" aria-expanded="false">';
             $output .= esc_html($item->title) . '</a>';
         } 
         // Level 1 - Check if there are Level 2 items (children)
