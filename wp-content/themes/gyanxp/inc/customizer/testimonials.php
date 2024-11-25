@@ -21,7 +21,7 @@ function testimonial_register( $wp_customize ) {
         ),
     ));
 
-    // Loop through dynamic number of testimonials
+    // Loop through dynamic number of testimonials based on user input
     $testimonial_count = get_theme_mod('gyanxp_testimonials_count', 4);  // Default to 4 if not set
     for ($i = 1; $i <= $testimonial_count; $i++) {
         // Testimonial Text
@@ -44,21 +44,6 @@ function testimonial_register( $wp_customize ) {
             'label'    => __("Testimonial {$i} Name", 'gyanxp'),
             'section'  => 'gyanxp_testimonials_section',
             'type'     => 'text',
-        ));
-
-        // Testimonial Rating
-        $wp_customize->add_setting( "gyanxp_testimonial_{$i}_rating", array(
-            'default'   => 5,
-            'transport' => 'refresh',
-        ));
-        $wp_customize->add_control( "gyanxp_testimonial_{$i}_rating", array(
-            'label'    => __("Testimonial {$i} Rating (1-5)", 'gyanxp'),
-            'section'  => 'gyanxp_testimonials_section',
-            'type'     => 'number',
-            'input_attrs' => array(
-                'min'  => 1,
-                'max'  => 5,
-            ),
         ));
 
         // Review Count

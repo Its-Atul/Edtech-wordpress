@@ -260,215 +260,12 @@ get_header();
 	<section class="online-course-carousel">
 		<div class="container pt-5 online-courses">
 			<div class="d-flex align-items-center justify-content-between">
-				<h5>Online Courses</h5>
-				<a href="" class="View-All">View All</a>
+				<h5><?php echo esc_html(get_theme_mod('online_courses_title', 'Online Courses')); ?></h>
+				<a href="<?php echo esc_url(get_theme_mod('online_courses_view_all_link', '#')); ?>" class="View-All">View All</a>
 			</div>
 			<div id="carouselExampleControls" class="carousel slide pt-4" data-bs-ride="carousel">
 				<div class="carousel-inner p-2">
 					<div class="carousel-item active">
-						<div class="d-flex carousel-item-contains">
-							<div class="div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div
-										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-							<div class="div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div
-										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-							<div class="div image-block-div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div
-										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-						</div>
-						<div class="d-flex carousel-item-contains carousel-items-contains-block">
-							<div class="div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div
-										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-							<div class="div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div
-										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-							<div class="div image-block-div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div
-										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-						</div>
-					</div>
-					<!-- Repeat similar structure for other carousel items -->
-					<div class="carousel-item">
-						<div class="d-flex carousel-item-contains">
-							<div class="div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div
-										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-							<div class="div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div
-										class="practice d-flex align-items-center justify-content-between flex-wrap  lg:flex-nowrap">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-							<div class="div image-block-div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-						</div>
-						<div class="d-flex carousel-item-contains carousel-items-contains-block">
-							<div class="div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div
-										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-							<div class="div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div
-										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-							<div class="div image-block-div">
-								<div class="image-sec">
-									<img class="d-block w-100"
-										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
-										alt="First slide">
-								</div>
-								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between">
-										<h5>CCC Practice Set</h5>
-										<span>(Hindi/English) </span>
-									</div>
-									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
-									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
-								</div>
-							</div>
-						</div>
-					</div>
-					<div class="carousel-item">
 						<div class="d-flex carousel-item-contains">
 							<div class="div">
 								<div class="image-sec">
@@ -1146,19 +943,11 @@ get_header();
 	<section class="pt-0 pt-md-5 mb-md-5 achivement-container">
 		<div class="container">
 			<div class="row align-items-center">
-
 				<!-- Left side START -->
 				<div class="col-lg-6 col-xxl-6 my-5 mt-lg-0">
 					<div class="row">
-
-
-
 						<div class="position-relative mt-5 mt-md-0 achivement-container-image">
-
-
-
 							<!-- Image -->
-
 							<svg width="600" height="600" viewBox="0 0 600 600" fill="none"
 								xmlns="http://www.w3.org/2000/svg">
 								<g clip-path="url(#clip0_1_1903)">
@@ -1872,8 +1661,6 @@ get_header();
 		</div>
 	</section>
 	<!---achivement-container end ----->
-
-	
 	<!-- Meet Our Team -->
 	<div class="meat-our-team">
 		<div class="container">
@@ -1944,162 +1731,49 @@ get_header();
 		<div class="testimonial-carousel-section container-fluid px-0">
 			<img src="<?php echo esc_url(url: get_template_directory_uri() . '/assets/img/crousel.png'); ?>" alt=""
 				class="w-100">
-			<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
-				<div class="d-flex align-items-center">
-					<div class="carousel-inner">
-						<!-- Image Slide -->
-						<div class="carousel-item active">
-							<div class="img-text-container">
-								<p>
-									"Thank you so much for your help. It's exactly what I've been looking for. You won't
-									regret it. It
-									really saves me time and effort. GyanXP is exactly what our business has been
-									lacking."
-								</p>
-								<div class="d-flex align-items-center">
-									<div class=""></div>
-									<div class="testimonial-text-container">
-										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25"
-											viewBox="0 0 137 25" fill="none">
-											<path
-												d="M11.9875 0.580078L16.0742 6.94269L23.3883 8.86324L18.6 14.7161L19.0336 22.2657L11.9875 19.5203L4.94142 22.2657L5.37504 14.7161L0.58671 8.86324L7.90078 6.94269L11.9875 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M40.2438 0.580078L44.3306 6.94269L51.6446 8.86324L46.8563 14.7161L47.2899 22.2657L40.2438 19.5203L33.1978 22.2657L33.6314 14.7161L28.8431 8.86324L36.1571 6.94269L40.2438 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M68.5 0.580078L72.5867 6.94269L79.9007 8.86324L75.1124 14.7161L75.546 22.2657L68.5 19.5203L61.4539 22.2657L61.8875 14.7161L57.0992 8.86324L64.4132 6.94269L68.5 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M96.7563 0.580078L100.843 6.94269L108.157 8.86324L103.369 14.7161L103.802 22.2657L96.7563 19.5203L89.7102 22.2657L90.1438 14.7161L85.3555 8.86324L92.6696 6.94269L96.7563 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M125.012 0.580078L129.099 6.94269L136.413 8.86324L131.625 14.7161L132.058 22.2657L125.012 19.5203L117.966 22.2657L118.4 14.7161L113.612 8.86324L120.926 6.94269L125.012 0.580078Z"
-												fill="#FBA333" />
-										</svg>
-										<p class="rating-text">18 reviews yet</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="carousel-item active">
-							<div class="img-text-container">
-								<p>
-									"Thank you so much for your help. It's exactly what I've been looking for. You won't
-									regret it. It
-									really saves me time and effort. GyanXP is exactly what our business has been
-									lacking."
-								</p>
-								<div class="d-flex align-items-center justify-content-between">
-									<div class="name fw-bold">Radhika Kali 1</div>
-									<div class="">
-										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25"
-											viewBox="0 0 137 25" fill="none">
-											<path
-												d="M11.9875 0.580078L16.0742 6.94269L23.3883 8.86324L18.6 14.7161L19.0336 22.2657L11.9875 19.5203L4.94142 22.2657L5.37504 14.7161L0.58671 8.86324L7.90078 6.94269L11.9875 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M40.2438 0.580078L44.3306 6.94269L51.6446 8.86324L46.8563 14.7161L47.2899 22.2657L40.2438 19.5203L33.1978 22.2657L33.6314 14.7161L28.8431 8.86324L36.1571 6.94269L40.2438 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M68.5 0.580078L72.5867 6.94269L79.9007 8.86324L75.1124 14.7161L75.546 22.2657L68.5 19.5203L61.4539 22.2657L61.8875 14.7161L57.0992 8.86324L64.4132 6.94269L68.5 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M96.7563 0.580078L100.843 6.94269L108.157 8.86324L103.369 14.7161L103.802 22.2657L96.7563 19.5203L89.7102 22.2657L90.1438 14.7161L85.3555 8.86324L92.6696 6.94269L96.7563 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M125.012 0.580078L129.099 6.94269L136.413 8.86324L131.625 14.7161L132.058 22.2657L125.012 19.5203L117.966 22.2657L118.4 14.7161L113.612 8.86324L120.926 6.94269L125.012 0.580078Z"
-												fill="#FBA333" />
-										</svg>
-										<p class="rating-text">2 reviews yet</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="carousel-item active">
-							<div class="img-text-container">
-								<p>
-									"Thank you so much for your help. It's exactly what I've been looking for. You won't
-									regret it. It
-									really saves me time and effort. GyanXP is exactly what our business has been
-									lacking."
-								</p>
-								<div class="d-flex align-items-center justify-content-between">
-									<div class="name fw-bold">Radhika Kali 3</div>
-									<div class="">
-										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25"
-											viewBox="0 0 137 25" fill="none">
-											<path
-												d="M11.9875 0.580078L16.0742 6.94269L23.3883 8.86324L18.6 14.7161L19.0336 22.2657L11.9875 19.5203L4.94142 22.2657L5.37504 14.7161L0.58671 8.86324L7.90078 6.94269L11.9875 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M40.2438 0.580078L44.3306 6.94269L51.6446 8.86324L46.8563 14.7161L47.2899 22.2657L40.2438 19.5203L33.1978 22.2657L33.6314 14.7161L28.8431 8.86324L36.1571 6.94269L40.2438 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M68.5 0.580078L72.5867 6.94269L79.9007 8.86324L75.1124 14.7161L75.546 22.2657L68.5 19.5203L61.4539 22.2657L61.8875 14.7161L57.0992 8.86324L64.4132 6.94269L68.5 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M96.7563 0.580078L100.843 6.94269L108.157 8.86324L103.369 14.7161L103.802 22.2657L96.7563 19.5203L89.7102 22.2657L90.1438 14.7161L85.3555 8.86324L92.6696 6.94269L96.7563 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M125.012 0.580078L129.099 6.94269L136.413 8.86324L131.625 14.7161L132.058 22.2657L125.012 19.5203L117.966 22.2657L118.4 14.7161L113.612 8.86324L120.926 6.94269L125.012 0.580078Z"
-												fill="#FBA333" />
-										</svg>
-										<p class="rating-text">12 reviews yet</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="carousel-item active">
-							<div class="img-text-container">
-								<p>
-									"Thank you so much for your help. It's exactly what I've been looking for. You won't
-									regret it. It
-									really saves me time and effort. GyanXP is exactly what our business has been
-									lacking."
-								</p>
-								<div class="d-flex align-items-center justify-content-between">
-									<div class="name fw-bold">Radhika Kali 3</div>
-									<div class="">
-										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25"
-											viewBox="0 0 137 25" fill="none">
-											<path
-												d="M11.9875 0.580078L16.0742 6.94269L23.3883 8.86324L18.6 14.7161L19.0336 22.2657L11.9875 19.5203L4.94142 22.2657L5.37504 14.7161L0.58671 8.86324L7.90078 6.94269L11.9875 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M40.2438 0.580078L44.3306 6.94269L51.6446 8.86324L46.8563 14.7161L47.2899 22.2657L40.2438 19.5203L33.1978 22.2657L33.6314 14.7161L28.8431 8.86324L36.1571 6.94269L40.2438 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M68.5 0.580078L72.5867 6.94269L79.9007 8.86324L75.1124 14.7161L75.546 22.2657L68.5 19.5203L61.4539 22.2657L61.8875 14.7161L57.0992 8.86324L64.4132 6.94269L68.5 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M96.7563 0.580078L100.843 6.94269L108.157 8.86324L103.369 14.7161L103.802 22.2657L96.7563 19.5203L89.7102 22.2657L90.1438 14.7161L85.3555 8.86324L92.6696 6.94269L96.7563 0.580078Z"
-												fill="#FBA333" />
-											<path
-												d="M125.012 0.580078L129.099 6.94269L136.413 8.86324L131.625 14.7161L132.058 22.2657L125.012 19.5203L117.966 22.2657L118.4 14.7161L113.612 8.86324L120.926 6.94269L125.012 0.580078Z"
-												fill="#FBA333" />
-										</svg>
-										<p class="rating-text">10 reviews yet</p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
+				<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+    <div class="d-flex align-items-center">
+        <div class="carousel-inner">
+            <?php
+            // Get the number of testimonials from the customizer setting
+            $testimonial_count = get_theme_mod('gyanxp_testimonials_count', 4);  // Default to 4 if not set
 
+            // Loop through the testimonials
+            for ($i = 1; $i <= $testimonial_count; $i++) {
+                $testimonial_text = get_theme_mod("gyanxp_testimonial_{$i}_text", ""); // Get testimonial text
+                $testimonial_name = get_theme_mod("gyanxp_testimonial_{$i}_name", ""); // Get reviewer name
+                $testimonial_reviews = get_theme_mod("gyanxp_testimonial_{$i}_reviews", 0); // Get review count
 
-				<!-- Controls (Optional) -->
-				<button class="carousel-control-prev text-primary d-none" type="button"
-					data-bs-target="#carouselExample" data-bs-slide="prev">
-					<span class="carousel-control-prev-icon" aria-hidden="true"></span>
-					<span class="visually-hidden">Previous</span>
-				</button>
-				<button class="carousel-control-next text-primary d-none" type="button"
-					data-bs-target="#carouselExample" data-bs-slide="next">
-					<span class="carousel-control-next-icon" aria-hidden="true"></span>
-					<span class="visually-hidden">Next</span>
-				</button>
-			</div>
+                // Display testimonial if text is set
+                if (!empty($testimonial_text)) :
+            ?>
+                <div class="carousel-item <?php echo $i == 1 ? 'active' : ''; ?>">
+                    <div class="img-text-container">
+                        <p>"<?php echo esc_html($testimonial_text); ?>"</p>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="name fw-bold"><?php echo esc_html($testimonial_name); ?></div>
+                            <div class="">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="137" height="25"
+                                     viewBox="0 0 137 25" fill="none">
+                                    <path d="M11.9875 0.580078L16.0742 6.94269L23.3883 8.86324L18.6 14.7161L19.0336 22.2657L11.9875 19.5203L4.94142 22.2657L5.37504 14.7161L0.58671 8.86324L7.90078 6.94269L11.9875 0.580078Z" fill="#FBA333" />
+                                    <path d="M40.2438 0.580078L44.3306 6.94269L51.6446 8.86324L46.8563 14.7161L47.2899 22.2657L40.2438 19.5203L33.1978 22.2657L33.6314 14.7161L28.8431 8.86324L36.1571 6.94269L40.2438 0.580078Z" fill="#FBA333" />
+                                    <path d="M68.5 0.580078L72.5867 6.94269L79.9007 8.86324L75.1124 14.7161L75.546 22.2657L68.5 19.5203L61.4539 22.2657L61.8875 14.7161L57.0992 8.86324L64.4132 6.94269L68.5 0.580078Z" fill="#FBA333" />
+                                    <path d="M96.7563 0.580078L100.843 6.94269L108.157 8.86324L103.369 14.7161L103.802 22.2657L96.7563 19.5203L89.7102 22.2657L90.1438 14.7161L85.3555 8.86324L92.6696 6.94269L96.7563 0.580078Z" fill="#FBA333" />
+                                    <path d="M125.012 0.580078L129.099 6.94269L136.413 8.86324L131.625 14.7161L132.058 22.2657L125.012 19.5203L117.966 22.2657L118.4 14.7161L113.612 8.86324L120.926 6.94269L125.012 0.580078Z" fill="#FBA333" />
+                                </svg>
+                                <p class="rating-text"><?php echo esc_html($testimonial_reviews); ?> reviews yet</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <?php
+                endif; // End if testimonial text exists
+            }
+            ?>
+        </div>
+    </div>
+</div>
+
 		</div>
 	</div>
 	<!---testimonial end-->

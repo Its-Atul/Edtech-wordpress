@@ -74,6 +74,10 @@
                 <a href="#" class="text-decoration-none" style="width: 40px;">
                   <img src=" <?php echo esc_url(get_template_directory_uri() . '/assets/img/fb.png'); ?>">
                 </a>
+                <!-- YT -->
+                <a href="#" class="text-decoration-none" style="width: 40px;">
+                  <img src=" <?php echo esc_url(get_template_directory_uri() . '/assets/img/yt.png'); ?>">
+                </a>
               </div>
             </div>
           </div>

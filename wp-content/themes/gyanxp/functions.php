@@ -290,3 +290,14 @@ if ( file_exists( $testimonials_customizer ) ) {
     // Log an error if the file doesn't exist
     error_log( 'Customizer settings file not found: ' . $testimonials_customizer );
 }
+
+// Path to the online_courses customizer settings file
+$online_courses_customizer = get_template_directory() . '/inc/customizer/online_courses.php';
+
+// Check if the online_courses customizer file exists before including it
+if ( file_exists( $online_courses_customizer ) ) {
+    require_once $online_courses_customizer;
+} else {
+    // Log an error if the file doesn't exist
+    error_log( 'Customizer settings file not found: ' . $online_courses_customizer );
+}
