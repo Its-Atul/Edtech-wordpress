@@ -509,6 +509,9 @@ a:visited {
     padding: 0;
     position: relative;
 }
+.sample-image .ytp-cued-thumbnail-overlay-image {
+    -webkit-background-size: 100%;
+}
 .sample-image {
     position: relative;
     z-index: 1;
