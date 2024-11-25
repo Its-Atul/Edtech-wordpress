@@ -143,15 +143,219 @@ get_header();
 
 
 	<!-- online-course -->
+	<!-- online-course -->
 	<section class="online-course-carousel">
 		<div class="container pt-5 online-courses">
 			<div class="d-flex align-items-center justify-content-between">
-				<h5><?php echo esc_html(get_theme_mod('online_courses_title', 'Online Courses')); ?></h>
-				<a href="<?php echo esc_url(get_theme_mod('online_courses_view_all_link', '#')); ?>" class="View-All">View All</a>
+				<h5>Online Courses</h5>
+				<a href="" class="View-All">View All</a>
 			</div>
 			<div id="carouselExampleControls" class="carousel slide pt-4" data-bs-ride="carousel">
 				<div class="carousel-inner p-2">
 					<div class="carousel-item active">
+						<div class="d-flex carousel-item-contains">
+							<div class="div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div
+										class="practice d-flex align-items-center justify-content-between flex-wrap lg:flex-nowrap">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+							<div class="div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+							<div class="div image-block-div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+						</div>
+						<div class="d-flex carousel-item-contains carousel-items-contains-block">
+							<div class="div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+							<div class="div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+							<div class="div image-block-div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- Repeat similar structure for other carousel items -->
+					<div class="carousel-item">
+						<div class="d-flex carousel-item-contains">
+							<div class="div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+							<div class="div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div
+										class="practice d-flex align-items-center justify-content-between flex-wrap  lg:flex-nowrap">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+							<div class="div image-block-div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div class="practice d-flex align-items-center justify-content-between">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+						</div>
+						<div class="d-flex carousel-item-contains carousel-items-contains-block">
+							<div class="div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+							<div class="div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+							<div class="div image-block-div">
+								<div class="image-sec">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
+								</div>
+								<div class="image-text  mt-3">
+									<div class="practice d-flex align-items-center justify-content-between">
+										<h5>CCC Practice Set</h5>
+										<span>(Hindi/English) </span>
+									</div>
+									<p>About Course CCC Practice Set के सभी प्रश्न CCC New Syllabus..</p>
+									<a href="#" class="view-details text-decoration-none text-white">View Details</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="carousel-item">
 						<div class="d-flex carousel-item-contains">
 							<div class="div">
 								<div class="image-sec">
