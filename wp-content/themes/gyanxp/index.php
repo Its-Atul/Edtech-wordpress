@@ -504,7 +504,7 @@ get_header();
                                     </svg>
                                 </span>
                                 <span
-                                    class="text-capitalize text-black text"><?php echo esc_html(get_theme_mod('youtube_section_button_text', 'Subscribe Now')); ?></span>
+                                    class="text-capitalize text-black text fw-bold"><?php echo esc_html(get_theme_mod('youtube_section_button_text', 'Subscribe Now')); ?></span>
                             </a>
                         </div>
                     </div>
