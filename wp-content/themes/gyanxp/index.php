@@ -79,151 +79,37 @@ get_header();
 	<!-- slider-end -->
 
 	<!--online cources start-->
-	<section class="container pb-4 pb-lg-5" data-id="45d031d6" data-element_type="section">
-		<div class="elementor-container elementor-column-gap-default mt-3">
-			<div class="elementor-column elementor-top-column elementor-element" data-id="4afac3e3"
-				data-element_type="column">
-				<div class="elementor-widget-wrap elementor-element-populated">
-					<section
-						class="elementor-section elementor-inner-section elementor-element  elementor-section-boxed elementor-section-height-default elementor-section-height-default elementskit-parallax-multi-container"
-						data-id="577a02e" data-element_type="section">
-						<div class="elementor-container elementor-column-gap-default">
-							<div class="elementor-column elementor-col-33" data-id="afd3950" data-element_type="column">
-								<div class="elementor-widget-wrap elementor-element-populated">
-									<div class="elementor-element elementor-element-7dc15f7 elementor-widget elementor-widget-image"
-										data-id="7dc15f7" data-element_type="widget"
-										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
-										data-widget_type="image.default">
-										<div class="elementor-widget-container">
-											<img fetchpriority="high" decoding="async" width="100" height="100"
-												src="https://gyanxp.yesworks.in/wp-content/uploads/2024/06/web.png"
-												class="attachment-large size-large wp-image-4337" alt=""
-												srcset="https://gyanxp.yesworks.in/wp-content/uploads/2024/06/web.png 512w, https://gyanxp.yesworks.in/wp-content/uploads/2024/06/web-294x300.png 294w"
-												sizes="(max-width: 512px) 100vw, 512px">
-										</div>
-									</div>
-									<div class="elementor-element elementor-element-af4226a elementor-widget elementor-widget-elementskit-funfact"
-										data-id="af4226a" data-element_type="widget"
-										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
-										data-widget_type="elementskit-funfact.default">
-										<div class="elementor-widget-container">
-											<div class="ekit-wid-con">
-												<div class="elementskit-funfact text-center     ">
-
-													<div class="elementskit-funfact-inner ">
-
-														<div class="funfact-content">
-															<div class="number-percentage-wraper">
-																<span class="number-percentage" data-value="20"
-																	data-animation-duration="3500"
-																	data-style="static">20</span>
-																+
-															</div>
-
-															<h3 class="funfact-title">Online Courses</h3>
-														</div>
-													</div>
-												</div>
-
-
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="elementor-column elementor-col-33" data-id="24604c4" data-element_type="column">
-								<div class="elementor-widget-wrap elementor-element-populated">
-									<div class="elementor-element elementor-element-4cd3f35 elementor-widget elementor-widget-image"
-										data-id="4cd3f35" data-element_type="widget"
-										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
-										data-widget_type="image.default">
-										<div class="elementor-widget-container">
-											<img decoding="async" width="100" height="100"
-												src="https://gyanxp.yesworks.in/wp-content/uploads/2024/06/student.png"
-												class="attachment-large size-large wp-image-4336" alt=""
-												srcset="https://gyanxp.yesworks.in/wp-content/uploads/2024/06/student.png 512w, https://gyanxp.yesworks.in/wp-content/uploads/2024/06/student-300x300.png 300w, https://gyanxp.yesworks.in/wp-content/uploads/2024/06/student-150x150.png 150w"
-												sizes="(max-width: 512px) 100vw, 512px">
-										</div>
-									</div>
-									<div class="elementor-element elementor-element-6a980bc elementor-widget elementor-widget-elementskit-funfact"
-										data-id="6a980bc" data-element_type="widget"
-										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
-										data-widget_type="elementskit-funfact.default">
-										<div class="elementor-widget-container">
-											<div class="ekit-wid-con">
-												<div class="elementskit-funfact text-center     ">
-
-													<div class="elementskit-funfact-inner ">
-
-														<div class="funfact-content">
-															<div class="number-percentage-wraper">
-																<span class="number-percentage" data-value="200"
-																	data-animation-duration="3500"
-																	data-style="static">200</span>
-																+
-															</div>
-
-															<h3 class="funfact-title">Happy Students</h3>
-														</div>
-													</div>
-												</div>
-
-
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-986641a"
-								data-id="986641a" data-element_type="column">
-								<div class="elementor-widget-wrap elementor-element-populated">
-									<div class="elementor-element elementor-element-1724291 elementor-widget elementor-widget-image"
-										data-id="1724291" data-element_type="widget"
-										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
-										data-widget_type="image.default">
-										<div class="elementor-widget-container">
-											<img decoding="async" width="100" height="100"
-												src="https://gyanxp.yesworks.in/wp-content/uploads/2024/06/online-learning.png"
-												class="attachment-large size-large wp-image-4335" alt=""
-												srcset="https://gyanxp.yesworks.in/wp-content/uploads/2024/06/online-learning.png 512w, https://gyanxp.yesworks.in/wp-content/uploads/2024/06/online-learning-300x300.png 300w, https://gyanxp.yesworks.in/wp-content/uploads/2024/06/online-learning-150x150.png 150w"
-												sizes="(max-width: 512px) 100vw, 512px">
-										</div>
-									</div>
-									<div class="elementor-element elementor-element-64b0f32 elementor-widget elementor-widget-elementskit-funfact"
-										data-id="64b0f32" data-element_type="widget"
-										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
-										data-widget_type="elementskit-funfact.default">
-										<div class="elementor-widget-container">
-											<div class="ekit-wid-con">
-												<div class="elementskit-funfact text-center     ">
-
-													<div class="elementskit-funfact-inner ">
-
-														<div class="funfact-content">
-															<div class="number-percentage-wraper">
-																<span class="number-percentage" data-value="20"
-																	data-animation-duration="3500"
-																	data-style="static">20</span>
-																+
-															</div>
-
-															<h3 class="funfact-title">E-books</h3>
-														</div>
-													</div>
-												</div>
-
-
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</section>
-				</div>
-			</div>
-		</div>
-	</section>
+    <section class="mt-2 container pb-4 pb-lg-5">
+        <div class="row flex-wrap">
+            <div class="col-md-4 col-6">
+                <div class="d-flex flex-column align-items-center justify-content-center">
+                    <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/courses.png'); ?>" alt="">
+                    <div class="courses-contain">
+                        <h2 class="text-center mb-0">20+</h2>
+                        <p class="text-center">Online Courses</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-6">
+                <div class="d-flex flex-column align-items-center justify-content-center">
+                    <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/courses2.png'); ?>" alt="">
+                    <div class="courses-contain">
+                        <h2 class="text-center mb-0">200+</h2>
+                        <p class="text-center">Happy Students</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-12">
+                <div class="d-flex flex-column align-items-center justify-content-center">
+                    <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/courses3.png'); ?>" alt="">
+                    <div class="courses-contain">
+                        <h2 class="text-center mb-0">20+</h2>
+                        <p class="text-center">E-books</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 	<!--end-->
 
 	<!-- card-section-start -->
@@ -380,7 +266,7 @@ get_header();
 		</div>
 	</section>
 
-	<!--you cam do gyanxp start-->
+	<!--youtube start-->
 	<section>
 		<div class="gyanxp-container">
 			<div class="container">
@@ -434,510 +320,751 @@ get_header();
 			</div>
 		</div>
 	</section>
-	<!--you cam do gyanxp end-->
+	<!--youtube end-->
 
-	<div class="test-series container">
-		<div class="test-series-text d-flex justify-content-between align-items-center">
-			<ul class="nav nav-tabs">
-				<li class="active"><a data-toggle="tab" href="#menu1">Test Series</a></li>
-				<li><a data-toggle="tab" href="#menu2">CCC</a></li>
-				<li><a data-toggle="tab" href="#menu3">MCQ</a></li>
-			</ul>
-			<a href="#" class="View-All">View All</a>
-		</div>
+	 <!--Test-series start-->
+     <section class="test-series-section">
+        <div class="container mt-5 test-series ">
 
-		<div class="tab-content mt-5 pt-4">
-			<div id="menu1" class="tab-pane fade">
-				<section
-					class="elementor-section elementor-inner-section elementor-element elementor-element-b99e791 elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default elementskit-parallax-multi-container"
-					data-id="b99e791" data-element_type="section"
-					data-settings="{&quot;ekit_has_onepagescroll_dot&quot;:&quot;yes&quot;}">
-					<div class="elementor-container elementor-column-gap-no">
-						<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-6316007"
-							data-id="6316007" data-element_type="column">
-							<div class="elementor-widget-wrap elementor-element-populated">
-								<div class="elementor-element elementor-element-1e01026 elementor-widget elementor-widget-elementskit-simple-tab"
-									data-id="1e01026" data-element_type="widget"
-									data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
-									data-widget_type="elementskit-simple-tab.default">
-									<div class="elementor-widget-container">
-										<div class="ekit-wid-con">
-											<div class="elementkit-tab-wraper vertical elementskit-fitcontent-tab">
-												<ul
-													class="nav nav-tabs elementkit-tab-nav d-flex flex-column gap-0 align-items-center ">
-													<li class="elementkit-nav-item" id="tab1">
-														<a class="elementkit-nav-link left-pos" data-toggle="tab"
-															href="#content-9376319672b01a39d6c9" aria-expanded="true">
-															CCC
-														</a>
-													</li>
-													<li class="elementkit-nav-item" id="tab2">
-														<a class="elementkit-nav-link left-pos" data-toggle="tab"
-															href="#content-864e8e6672b01a39d6c9">
-															CCC+
-														</a>
-													</li>
-													<li class="elementkit-nav-item" id="tab3">
-														<a class="elementkit-nav-link left-pos" data-toggle="tab"
-															href="#content-11e0a16672b01a39d6c9">
-															O Level
-														</a>
-													</li>
-													<li class="elementkit-nav-item" id="tab4">
-														<a class="elementkit-nav-link left-pos active show"
-															data-toggle="tab" href="#content-d257262672b01a39d6c9">
-															A Level
-														</a>
-													</li>
-												</ul>
+            <!-- Dropdown for small screens -->
+            <div class="d-flex justify-content-between flex-wrap">
+                <div class="align-items-center d-flex d-lg-none mb-4 mb-lg-0 gap-4 gap-lg-none overflow-auto ">
+                    <div class="dropdown-tabs">
+                        <select class="form-select" id="dropdownMenu1">
+                            <option value="" selected disabled>Test Series</option>
+                            <option value="pills-home-item1">CCC</option>
+                            <option value="pills-home-item2">CCC+</option>
+                            <option value="pills-home-item3">O Level</option>
+                            <option value="pills-home-item4">A Level</option>
+                        </select>
+                    </div>
 
-												<!-- Tab Content -->
-												<div class="tab-content">
-													<div class="tab-pane fade" id="content-9376319672b01a39d6c9">
-														<div
-															class="extension d-flex align-items-center justify-content-between w-100">
-															<div class="element-nav-part">
-																<h3>CCC Part 1</h3>
-																<ul class="tab-content-element ps-0">
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of
-																			file extensions</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files
-																			and Folder Management</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding,
-																			removing & Sharing Printers</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add
-																			or Remove Program and features</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href=""
-																			class="text-decoration-none">Operating
-																			System Simple Setting</a>
-																	</li>
-																</ul>
-															</div>
-															<div class="element-nav-part">
-																<h3>CCC Part 1</h3>
-																<ul class="tab-content-element ps-0">
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of
-																			file extensions</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files
-																			and Folder Management</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding,
-																			removing & Sharing Printers</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add
-																			or Remove Program and features</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href=""
-																			class="text-decoration-none">Operating
-																			System Simple Setting</a>
-																	</li>
-																</ul>
-															</div>
-														</div>
-													</div>
+                    <div class="dropdown-tabs">
+                        <select class="form-select" id="dropdownMenu2">
+                            <option value="" selected disabled>CCC</option>
+                            <option value="pills-profile-item1">CCC part1</option>
+                            <option value="pills-profile-item2">CCC part2</option>
+                            <option value="pills-profile-item3">CCC part3</option>
+                            <option value="pills-profile-item4">CCC part4</option>
+                        </select>
+                    </div>
 
-													<div class="tab-pane fade" id="content-864e8e6672b01a39d6c9">
-														<div
-															class="extension d-flex align-items-center justify-content-between w-100">
-															<div class="element-nav-part">
-																<h3>CCC+ Part 2</h3>
-																<ul class="tab-content-element ps-0">
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of
-																			file extensions</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files
-																			and Folder Management</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding,
-																			removing & Sharing Printers</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add
-																			or Remove Program and features</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href=""
-																			class="text-decoration-none">Operating
-																			System Simple Setting</a>
-																	</li>
-																</ul>
-															</div>
-															<div class="element-nav-part">
-																<h3>CCC+ Part 2</h3>
-																<ul class="tab-content-element ps-0">
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of
-																			file extensions</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files
-																			and Folder Management</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding,
-																			removing & Sharing Printers</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add
-																			or Remove Program and features</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href=""
-																			class="text-decoration-none">Operating
-																			System Simple Setting</a>
-																	</li>
-																</ul>
-															</div>
-														</div>
-													</div>
+                    <div class="dropdown-tabs">
+                        <select class="form-select" id="dropdownMenu3">
+                            <option value="" selected disabled>CCC</option>
+                            <option value="pills-contact-item1">MCQ 1</option>
+                            <option value="pills-contact-item2">MCQ 2</option>
+                            <option value="pills-contact-item3">MCQ 3</option>
+                            <option value="pills-contact-item4">MCQ 4</option>
+                        </select>
+                    </div>
+                </div>
+                <a href="#" class="View-All d-lg-none d-block mb-4">View All</a>
+            </div>
 
-													<div class="tab-pane fade" id="content-11e0a16672b01a39d6c9">
-														<div
-															class="extension d-flex align-items-center  justify-content-between w-100">
-															<div class="element-nav-part">
-																<h3>O Level Part 3</h3>
-																<ul class="tab-content-element ps-0">
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of
-																			file extensions</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files
-																			and Folder Management</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding,
-																			removing & Sharing Printers</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add
-																			or Remove Program and features</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3">
-																		<img src="images/Folder.png" alt="">
-																		<a href=""
-																			class="text-decoration-none">Operating
-																			System Simple Setting</a>
-																	</li>
-																</ul>
-															</div>
-															<div class="element-nav-part">
-																<h3>O Level Part 3</h3>
-																<ul class="tab-content-element ps-0">
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of
-																			file extensions</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files
-																			and Folder Management</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding,
-																			removing & Sharing Printers</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add
-																			or Remove Program and features</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href=""
-																			class="text-decoration-none">Operating
-																			System Simple Setting</a>
-																	</li>
-																</ul>
-															</div>
-														</div>
-													</div>
+            <!-- Horizontal Pills navigation -->
+            <div class="d-none d-lg-block">
+                <div class="test-series-text d-flex justify-content-between align-items-center">
+                    <ul class="nav nav-pills mb-0 gap-4" id="pills-tab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">Test Series</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">CCC</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">MCQ</button>
+                        </li>
+                    </ul>
+                    <a href="#" class="View-All">View All</a>
+                </div>
+                <!-- Main Tab Content -->
+                <div class="tab-content" id="pills-tabContent">
+                    <!-- Tab 1 -->
+                    <div class="tab-pane fade show active mt-5" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab">
+                        <div class="vertical-tabs">
+                            <!-- Vertical Pills navigation inside Tab 1 -->
+                            <div class="row justify-content-between">
+                                <div class="col-md-3">
+                                    <ul class="nav nav-pills flex-column mb-3 gap-4" id="pills-home-vertical-tab" role="tablist">
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link active" id="pills-home-item1-tab" data-bs-toggle="pill" data-bs-target="#pills-home-item1" type="button" role="tab" aria-controls="pills-home-item1" aria-selected="true">CCC</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="pills-home-item2-tab" data-bs-toggle="pill" data-bs-target="#pills-home-item2" type="button" role="tab" aria-controls="pills-home-item2" aria-selected="false">CCC+</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="pills-home-item3-tab" data-bs-toggle="pill" data-bs-target="#pills-home-item3" type="button" role="tab" aria-controls="pills-home-item3" aria-selected="false">O Level</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="pills-home-item4-tab" data-bs-toggle="pill" data-bs-target="#pills-home-item4" type="button" role="tab" aria-controls="pills-home-item4" aria-selected="false">A Level</button>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <!-- Vertical Tab Content under Tab 1 -->
+                                <div class="col-md-9">
+                                    <div class="tab-content" id="pills-home-vertical-tabContent">
+                                        <div class="tab-pane fade show active " id="pills-home-item1" role="tabpanel" aria-labelledby="pills-home-item1-tab">
+                                            <div  class="container container-lg-none dropdown-content d-flex align-items-center gap-5 flex-lg-nowrap flex-wrap">
+                                                <div class="element-nav-part">
+                                                    <h3>CCC Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="element-nav-part">
+                                                    <h3>CCC Part 2</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="pills-home-item2" role="tabpanel" aria-labelledby="pills-home-item2-tab">
+                                            <div  class="container container-lg-none dropdown-content d-flex align-items-center gap-5 flex-lg-nowrap flex-wrap">
+                                                <div class="element-nav-part">
+                                                    <h3>CCC+ Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="element-nav-part">
+                                                    <h3>CCC+ Part 2</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="pills-home-item3" role="tabpanel" aria-labelledby="pills-home-item3-tab">
+                                            <div  class="container container-lg-none dropdown-content d-flex align-items-center gap-5 flex-lg-nowrap flex-wrap">
+                                                <div class="element-nav-part">
+                                                    <h3>O Level Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="element-nav-part">
+                                                    <h3>O Level Part 2</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="pills-home-item4" role="tabpanel" aria-labelledby="pills-home-item4-tab">
+                                            <div  class="container container-lg-none dropdown-content d-flex align-items-center gap-5 flex-lg-nowrap flex-wrap">
+                                                <div class="element-nav-part">
+                                                    <h3>A Level Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="element-nav-part">
+                                                    <h3>A Level Part 2</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
 
-													<div class="tab-pane fade show active"
-														id="content-d257262672b01a39d6c9">
-														<div
-															class="extension d-flex align-items-center justify-content-between w-100">
-															<div class="element-nav-part">
-																<h3>A Level Part 1</h3>
-																<ul class="tab-content-element ps-0">
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of
-																			file extensions</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files
-																			and Folder Management</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding,
-																			removing & Sharing Printers</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add
-																			or Remove Program and features</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href=""
-																			class="text-decoration-none">Operating
-																			System Simple Setting</a>
-																	</li>
-																</ul>
-															</div>
-															<div class="element-nav-part">
-																<h3>A Level Part 1</h3>
-																<ul class="tab-content-element ps-0">
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of
-																			file extensions</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files
-																			and Folder Management</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding,
-																			removing & Sharing Printers</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add
-																			or Remove Program and features</a>
-																	</li>
-																	<li
-																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
-																		<img src="images/Folder.png" alt="">
-																		<a href=""
-																			class="text-decoration-none">Operating
-																			System Simple Setting</a>
-																	</li>
-																</ul>
-															</div>
-														</div>
-													</div>
-												</div>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</section>
-			</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-			<div id="menu2" class="tab-pane fade">
-				<h3>Menu 2</h3>
-				<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium,
-					totam rem
-					aperiam.</p>
-			</div>
+                    <!-- Tab 2 -->
+                    <div class="tab-pane fade  mt-5" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab">
+                        <div class="vertical-tabs">
+                            <div class="row justify-content-between">
+                                <div class="col-md-3">
+                                    <ul class="nav nav-pills flex-column mb-3 gap-4" id="pills-profile-vertical-tab" role="tablist">
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link active" id="pills-profile-item1-tab" data-bs-toggle="pill" data-bs-target="#pills-profile-item1" type="button" role="tab" aria-controls="pills-profile-item1" aria-selected="true">Item 1</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="pills-profile-item2-tab" data-bs-toggle="pill" data-bs-target="#pills-profile-item2" type="button" role="tab" aria-controls="pills-profile-item2" aria-selected="false">Item 2</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="pills-profile-item3-tab" data-bs-toggle="pill" data-bs-target="#pills-profile-item3" type="button" role="tab" aria-controls="pills-profile-item3" aria-selected="false">Item 3</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="pills-profile-item4-tab" data-bs-toggle="pill" data-bs-target="#pills-profile-item4" type="button" role="tab" aria-controls="pills-profile-item4" aria-selected="false">Item 4</button>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-9">
+                                    <div class="tab-content" id="pills-profile-vertical-tabContent">
+                                        <div class="tab-pane fade show active" id="pills-profile-item1" role="tabpanel" aria-labelledby="pills-profile-item1-tab">
+                                            <div  class="container container-lg-none dropdown-content d-flex align-items-center gap-5 flex-lg-nowrap flex-wrap">
+                                                <div class="element-nav-part">
+                                                    <h3>item Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="element-nav-part">
+                                                    <h3>item Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="pills-profile-item2" role="tabpanel" aria-labelledby="pills-profile-item2-tab">
+                                            <div  class="container container-lg-none dropdown-content d-flex align-items-center gap-5 flex-lg-nowrap flex-wrap">
+                                                <div class="element-nav-part">
+                                                    <h3>item Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="element-nav-part">
+                                                    <h3>item Part 2</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="pills-profile-item3" role="tabpanel" aria-labelledby="pills-profile-item3-tab">
+                                            <div  class="container container-lg-none dropdown-content d-flex align-items-center gap-5 flex-lg-nowrap flex-wrap">
+                                                <div class="element-nav-part">
+                                                    <h3>item Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="element-nav-part">
+                                                    <h3>item Part 2</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="pills-profile-item4" role="tabpanel" aria-labelledby="pills-profile-item4-tab">
+                                            <div  class="container container-lg-none dropdown-content d-flex align-items-center gap-5 flex-lg-nowrap flex-wrap">
+                                                <div class="element-nav-part">
+                                                    <h3> Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="element-nav-part">
+                                                    <h3>item Part  2</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-			<div id="menu3" class="tab-pane fade">
-				<h3>Menu 3</h3>
-				<p>Eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
-				</p>
-			</div>
-		</div>
-	</div>
+                    <!-- Tab 3 -->
+                    <div class="tab-pane fade  mt-5" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab">
+                        <div class="vertical-tabs">
+                            <div class="row justify-content-between">
+                                <div class="col-md-3">
+                                    <ul class="nav nav-pills flex-column mb-3 gap-4" id="pills-contact-vertical-tab" role="tablist">
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link active" id="pills-contact-item1-tab" data-bs-toggle="pill" data-bs-target="#pills-contact-item1" type="button" role="tab" aria-controls="pills-contact-item1" aria-selected="true">Item 1</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="pills-contact-item2-tab" data-bs-toggle="pill" data-bs-target="#pills-contact-item2" type="button" role="tab" aria-controls="pills-contact-item2" aria-selected="false">Item 2</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="pills-contact-item3-tab" data-bs-toggle="pill" data-bs-target="#pills-contact-item3" type="button" role="tab" aria-controls="pills-contact-item3" aria-selected="false">Item 3</button>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-9">
+                                    <div class="tab-content" id="pills-contact-vertical-tabContent">
+                                        <div class="tab-pane fade show active" id="pills-contact-item1" role="tabpanel" aria-labelledby="pills-contact-item1-tab">
+                                            <div  class="container container-lg-none dropdown-content d-flex align-items-center gap-5 flex-lg-nowrap flex-wrap">
+                                                <div class="element-nav-part">
+                                                    <h3>Mcq item Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="element-nav-part">
+                                                    <h3>Mcq item Part 2</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="pills-contact-item2" role="tabpanel" aria-labelledby="pills-contact-item2-tab">
+                                            <div  class="container container-lg-none dropdown-content d-flex align-items-center gap-5 flex-lg-nowrap flex-wrap">
+                                                <div class="element-nav-part">
+                                                    <h3>Mcq item Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="element-nav-part">
+                                                    <h3>Mcq item Part 2</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="pills-contact-item3" role="tabpanel" aria-labelledby="pills-contact-item3-tab">
+                                            <div  class="container container-lg-none dropdown-content d-flex align-items-center gap-5 flex-lg-nowrap flex-wrap">
+                                                <div class="element-nav-part">
+                                                    <h3>Mcq item Part 1</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="element-nav-part">
+                                                    <h3>Mcq item Part 2</h3>
+                                                    <ul class="tab-content-element ps-0 d-flex flex-column gap-1 mt-1 ms-0">
+                                                        <li class="list-unstyled d-flex align-items-center gap-3">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Types of file extensions</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Files and Folder Management</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+                                                        </li>
+                                                        <li class="list-unstyled d-flex align-items-center gap-3 ">
+                                                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Folder.png'); ?>" alt="">
+                                                            <a href="" class="text-decoration-none">Operating System Simple Setting</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-	<div class="test-series-tab">
-		<div class="container mt-5">
-			<div class="dropdown">
-				<div
-					class="dropdown-btn d-flex align-items-center justify-content-between lg:gap-0 gap-4 flex-wrap md:flex-nowrap">
-					<div class="drop-btn d-flex align-items-center gap-3">
-						<button class="btn btn-primary dropdown-toggle" type="button" id="dropdownMenuButton"
-							data-bs-toggle="dropdown" aria-expanded="false">
-							Select Menu
-						</button>
-						<button class="btn btn-primary dropdown-toggle" type="button" id="dropdownMenuButton1"
-							data-bs-toggle="dropdown" aria-expanded="false">
-							Test
-						</button>
-						<button class="btn btn-primary dropdown-toggle" type="button" id="dropdownMenuButton2"
-							data-bs-toggle="dropdown" aria-expanded="false">
-							Mcq
-						</button>
-					</div>
-					<a href="#" class="View-All">View All</a>
-				</div>
+        <div id="tabContentDisplay" class="dropdown-item-div d-lg-none d-block"></div>
 
-				<!-- Dropdown Menu -->
-				<ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-					<li><a class="dropdown-item" href="#" data-target="content1">CCC</a></li>
-					<li><a class="dropdown-item" href="#" data-target="content2">CCC+</a></li>
-					<li><a class="dropdown-item" href="#" data-target="content3">O Level</a></li>
-					<li><a class="dropdown-item" href="#" data-target="content4">A Level</a></li>
-				</ul>
-			</div>
-
-			<!-- Content Containers -->
-			<div class="content-container mt-4">
-				<!-- Content 1 -->
-				<div id="content1" class="dropdown-content">
-					<div class="element-nav-part">
-						<h3>A Level Part 1</h3>
-						<ul class="tab-content-element ps-0">
-							<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
-								<img src="images/Folder.png" alt="">
-								<a href="" class="text-decoration-none">Types of file extensions</a>
-							</li>
-							<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
-								<img src="images/Folder.png" alt="">
-								<a href="" class="text-decoration-none">Files and Folder Management</a>
-							</li>
-							<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
-								<img src="images/Folder.png" alt="">
-								<a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
-							</li>
-							<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
-								<img src="images/Folder.png" alt="">
-								<a href="" class="text-decoration-none">To Add or Remove Program and features</a>
-							</li>
-							<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
-								<img src="images/Folder.png" alt="">
-								<a href="" class="text-decoration-none">Operating System Simple Setting</a>
-							</li>
-						</ul>
-					</div>
-					<div class="element-nav-part mt-4">
-						<h3>A Level Part 1</h3>
-						<ul class="tab-content-element ps-0">
-							<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
-								<img src="images/Folder.png" alt="">
-								<a href="" class="text-decoration-none">Types of file extensions</a>
-							</li>
-							<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
-								<img src="images/Folder.png" alt="">
-								<a href="" class="text-decoration-none">Files and Folder Management</a>
-							</li>
-							<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
-								<img src="images/Folder.png" alt="">
-								<a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
-							</li>
-							<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
-								<img src="images/Folder.png" alt="">
-								<a href="" class="text-decoration-none">To Add or Remove Program and features</a>
-							</li>
-							<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
-								<img src="images/Folder.png" alt="">
-								<a href="" class="text-decoration-none">Operating System Simple Setting</a>
-							</li>
-						</ul>
-					</div>
-				</div>
-
-				<!-- Content 2 -->
-				<div id="content2" class="dropdown-content">
-					<h3>Content 2</h3>
-					<p>This is the content for the second option.</p>
-				</div>
-
-				<!-- Content 3 -->
-				<div id="content3" class="dropdown-content">
-					<h3>Content 3</h3>
-					<p>This is the content for the third option.</p>
-				</div>
-
-				<!-- Content 4 -->
-				<div id="content4" class="dropdown-content">
-					<h3>Content 4</h3>
-					<p>This is the content for the fourth option.</p>
-				</div>
-			</div>
-		</div>
-	</div>
+    </section>
+    <!---test series end---->
 
 	<!---achivement-container start-->
 	<section class="pt-0 pt-md-5 mb-md-5 achivement-container">

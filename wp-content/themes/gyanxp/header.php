@@ -23,6 +23,7 @@
 </head>
 
 <body <?php body_class(); ?>>
+	<!-- test -->
 	<?php wp_body_open(); ?>
 	<!-- top-notification-bar -->
 	<div class="top-notification-bar">
