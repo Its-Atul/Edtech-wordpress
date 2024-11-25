@@ -32,7 +32,7 @@
 				<div class="d-flex justify-content-between align-items-center w-100">
 					<p class="m-0 text-center text-white notification-text">
 						<?php echo esc_html(get_theme_mod('top_notification_text', 'Get our mobile app on play store -')); ?>
-						<a href="<?php echo esc_url(get_theme_mod('top_notification_link', '#')); ?>" class="ps-2 text-decoration-none mb-0 text-decoration-underline">
+						<a href="<?php echo esc_url(get_theme_mod('top_notification_link', '#')); ?>" class="ps-2 text-decoration-none mb-0">
 							<?php echo esc_html(get_theme_mod('top_notification_link_text', 'Download Now')); ?>
 						</a>
 					</p>

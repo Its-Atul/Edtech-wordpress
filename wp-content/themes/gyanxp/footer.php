@@ -36,21 +36,7 @@
 
               </span>
               <span class="cstm-g-block cstm-g-sm:hidden">
-                <!-- <svg id="icon_action_plus" data-name="icon / action / plus" xmlns="http://www.w3.org/2000/svg"
-                    xmlns:xlink="http://www.w3.org/1999/xlink" width="11" height="11" viewBox="0 0 11 11">
-                    <defs>
-                      <clipPath id="clip-path">
-                        <path id="icon_plus" data-name="icon / plus"
-                          d="M11,5.5a.65.65,0,0,1-.687.688H6.188v4.125A.65.65,0,0,1,5.5,11a.65.65,0,0,1-.687-.687V6.188H.688A.65.65,0,0,1,0,5.5a.65.65,0,0,1,.688-.687H4.813V.688A.65.65,0,0,1,5.5,0a.65.65,0,0,1,.688.688V4.813h4.125A.65.65,0,0,1,11,5.5Z"
-                          fill="#000"></path>
-                      </clipPath> &nbsp;
-                    </defs>
-                    <g id="Group_230" data-name="Group 230">
-                      <path id="icon_plus-2" data-name="icon / plus"
-                        d="M11,5.5a.65.65,0,0,1-.687.688H6.188v4.125A.65.65,0,0,1,5.5,11a.65.65,0,0,1-.687-.687V6.188H.688A.65.65,0,0,1,0,5.5a.65.65,0,0,1,.688-.687H4.813V.688A.65.65,0,0,1,5.5,0a.65.65,0,0,1,.688.688V4.813h4.125A.65.65,0,0,1,11,5.5Z"
-                        fill="#000"></path>
-                    </g>
-                  </svg> -->
+              <img src=" <?php echo esc_url(get_template_directory_uri() . '/assets/img/plus.png'); ?>">
               </span>
             </div>
             <div

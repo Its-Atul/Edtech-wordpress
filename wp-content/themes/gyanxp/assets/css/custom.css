@@ -4,6 +4,11 @@
     font-family: 'Montserrat'; /* Font name */
     src: url('../fonts/Montserrat-Regular.woff2'); /* Path to the font file */
 }
+/* scrollrbar hidden */
+::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+  } 
 body .bg-primary:hover,
 .syllabus .view-course:hover,
 .view-class:hover,
@@ -509,7 +514,7 @@ a:visited {
     padding: 0;
     position: relative;
 }
-.sample-image .ytp-cued-thumbnail-overlay-image {
+ .ytp-cued-thumbnail-overlay-image {
     -webkit-background-size: 100%;
 }
 .sample-image {
