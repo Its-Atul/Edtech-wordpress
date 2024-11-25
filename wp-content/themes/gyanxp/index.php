@@ -469,7 +469,7 @@ get_header();
 			</div>
 		</div>
 	</section>
-
+<!-- end section -->
 	<!--youtube start-->
 	<section>
 		<div class="gyanxp-container">
