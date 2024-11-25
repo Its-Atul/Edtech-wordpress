@@ -18,73 +18,64 @@ get_header();
 <main>
 	<!-- slider start-->
 	<section>
-		<div id="carouselExampleCaptions" class="carousel slide carousel-container mb-5 lg:p-0 py-5 px-2" data-bs-ride="carousel">
+		<div id="carouselExampleCaptions" class="carousel slide carousel-container mb-5 lg:p-0 py-5 px-2"
+			data-bs-ride="carousel">
 			<div class="container lg:p-0 py-4">
 				<div class="carousel-inner">
-					<div class="carousel-item active">
-						<div class="d-flex align-items-center gap-5 justify-content-center">
-							<div class="syllabus md:w-50 w-100">
-								<h5>New Syllabus Mock Test</h5>
-								<p>GyanXP is an interesting platform that will teach you in more an interactive way</p>
-								<div
-									class="d-flex align-items-center gap-2 mt-3 pt-3 lg:flex-nowrap flex-wrap justify-content-center justify-content-md-start">
-									<a href="" class="view-course text-center">View Courses</a>
-									<span></span>
-									<a href="" class="view-class text-center">View Classes</a>
+					<?php
+					$slide_count = get_theme_mod('carousel_slide_count', 3); // Get the number of slides from customizer
+					
+					// Loop through slides
+					for ($i = 1; $i <= $slide_count; $i++) {
+						// Get slide settings dynamically
+						$heading = get_theme_mod("carousel_slide_{$i}_heading", "Slide $i Heading");
+						$paragraph = get_theme_mod("carousel_slide_{$i}_paragraph", "Description for Slide $i");
+						$button_1_text = get_theme_mod("carousel_slide_{$i}_button_1_text", "1"); // Updated to "1"
+						$button_2_text = get_theme_mod("carousel_slide_{$i}_button_2_text", "2"); // Updated to "2"
+						$button_1_link = get_theme_mod("carousel_slide_{$i}_button_1_link", "#");
+						$button_2_link = get_theme_mod("carousel_slide_{$i}_button_2_link", "#");
+						$image_url = get_theme_mod("carousel_slide_{$i}_image", get_template_directory_uri() . '/assets/img/default-image.png');
+
+						// Set active class for the first slide
+						$active_class = ($i == 1) ? 'active' : '';
+						?>
+						<div class="carousel-item <?php echo esc_attr($active_class); ?>">
+							<div class="d-flex align-items-center gap-5 justify-content-center">
+								<div class="syllabus md:w-50 w-100">
+									<h5><?php echo esc_html($heading); ?></h5>
+									<p><?php echo esc_textarea($paragraph); ?></p>
+									<div
+										class="d-flex align-items-center gap-2 mt-3 pt-3 lg:flex-nowrap flex-wrap justify-content-center justify-content-md-start">
+										<a href="<?php echo esc_url($button_1_link); ?>" class="view-course text-center">
+											<?php echo esc_html($button_1_text); ?>
+										</a>
+										<span></span>
+										<a href="<?php echo esc_url($button_2_link); ?>" class="view-class text-center">
+											<?php echo esc_html($button_2_text); ?>
+										</a>
+									</div>
+								</div>
+								<div class="w-50 d-md-block d-none">
+									<img src="<?php echo esc_url($image_url); ?>" alt="carousel image" class="w-100">
 								</div>
 							</div>
-							<div class="w-50 d-md-block d-none">
-								<img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (2).png'); ?>" alt="" class="w-100 ">
-							</div>
 						</div>
-					</div>
-					<div class="carousel-item">
-						<div class="d-flex align-items-center gap-5 justify-content-center">
-							<div class="syllabus md:w-50 w-100">
-								<h5>New Syllabus Mock Test</h5>
-								<p>GyanXP is an interesting platform that will teach you in more an interactive way</p>
-								<div
-									class="d-flex align-items-center gap-2 mt-3 pt-3 lg:flex-nowrap flex-wrap justify-content-center justify-content-md-start">
-									<a href="" class="view-course text-center">View Courses</a>
-									<span></span>
-									<a href="" class="view-class text-center">View Classes</a>
-								</div>
-							</div>
-							<div class="w-50 d-md-block d-none">
-								<img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (2).png'); ?>" alt="" class="w-100 ">
-							</div>
-						</div>
-					</div>
-					<div class="carousel-item">
-						<div class="d-flex align-items-center gap-5 justify-content-center">
-							<div class="syllabus md:w-50 w-100">
-								<h5>New Syllabus Mock Test</h5>
-								<p>GyanXP is an interesting platform that will teach you in more an interactive way</p>
-								<div
-									class="d-flex align-items-center gap-2 mt-3 pt-3 lg:flex-nowrap flex-wrap justify-content-center justify-content-md-start">
-									<a href="" class="view-course text-center">View Courses</a>
-									<span></span>
-									<a href="" class="view-class text-center">View Classes</a>
-								</div>
-							</div>
-							<div class="w-50 d-md-block d-none">
-								<img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (2).png'); ?>" alt="" class="w-100 ">
-							</div>
-						</div>
-					</div>
+					<?php } ?>
 				</div>
 			</div>
 
 			<div class="carousel-indicators">
-				<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
-					aria-current="true" aria-label="Slide 1"></button>
-				<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
-					aria-label="Slide 2"></button>
-				<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
-					aria-label="Slide 3"></button>
+				<?php
+				// Loop through to create indicators dynamically
+				for ($i = 0; $i < $slide_count; $i++) {
+					$active_class = ($i == 0) ? 'active' : '';
+					echo '<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="' . $i . '" class="' . esc_attr($active_class) . '" aria-current="true" aria-label="Slide ' . ($i + 1) . '"></button>';
+				}
+				?>
 			</div>
 		</div>
 	</section>
+
 	<!-- slider-end -->
 
 	<!--online cources start-->
@@ -101,7 +92,8 @@ get_header();
 								<div class="elementor-widget-wrap elementor-element-populated">
 									<div class="elementor-element elementor-element-7dc15f7 elementor-widget elementor-widget-image"
 										data-id="7dc15f7" data-element_type="widget"
-										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="image.default">
+										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
+										data-widget_type="image.default">
 										<div class="elementor-widget-container">
 											<img fetchpriority="high" decoding="async" width="100" height="100"
 												src="https://gyanxp.yesworks.in/wp-content/uploads/2024/06/web.png"
@@ -110,8 +102,7 @@ get_header();
 												sizes="(max-width: 512px) 100vw, 512px">
 										</div>
 									</div>
-									<div
-										class="elementor-element elementor-element-af4226a elementor-widget elementor-widget-elementskit-funfact"
+									<div class="elementor-element elementor-element-af4226a elementor-widget elementor-widget-elementskit-funfact"
 										data-id="af4226a" data-element_type="widget"
 										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
 										data-widget_type="elementskit-funfact.default">
@@ -123,7 +114,8 @@ get_header();
 
 														<div class="funfact-content">
 															<div class="number-percentage-wraper">
-																<span class="number-percentage" data-value="20" data-animation-duration="3500"
+																<span class="number-percentage" data-value="20"
+																	data-animation-duration="3500"
 																	data-style="static">20</span>
 																+
 															</div>
@@ -143,7 +135,8 @@ get_header();
 								<div class="elementor-widget-wrap elementor-element-populated">
 									<div class="elementor-element elementor-element-4cd3f35 elementor-widget elementor-widget-image"
 										data-id="4cd3f35" data-element_type="widget"
-										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="image.default">
+										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
+										data-widget_type="image.default">
 										<div class="elementor-widget-container">
 											<img decoding="async" width="100" height="100"
 												src="https://gyanxp.yesworks.in/wp-content/uploads/2024/06/student.png"
@@ -152,8 +145,7 @@ get_header();
 												sizes="(max-width: 512px) 100vw, 512px">
 										</div>
 									</div>
-									<div
-										class="elementor-element elementor-element-6a980bc elementor-widget elementor-widget-elementskit-funfact"
+									<div class="elementor-element elementor-element-6a980bc elementor-widget elementor-widget-elementskit-funfact"
 										data-id="6a980bc" data-element_type="widget"
 										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
 										data-widget_type="elementskit-funfact.default">
@@ -165,7 +157,8 @@ get_header();
 
 														<div class="funfact-content">
 															<div class="number-percentage-wraper">
-																<span class="number-percentage" data-value="200" data-animation-duration="3500"
+																<span class="number-percentage" data-value="200"
+																	data-animation-duration="3500"
 																	data-style="static">200</span>
 																+
 															</div>
@@ -181,13 +174,13 @@ get_header();
 									</div>
 								</div>
 							</div>
-							<div
-								class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-986641a"
+							<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-986641a"
 								data-id="986641a" data-element_type="column">
 								<div class="elementor-widget-wrap elementor-element-populated">
 									<div class="elementor-element elementor-element-1724291 elementor-widget elementor-widget-image"
 										data-id="1724291" data-element_type="widget"
-										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="image.default">
+										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
+										data-widget_type="image.default">
 										<div class="elementor-widget-container">
 											<img decoding="async" width="100" height="100"
 												src="https://gyanxp.yesworks.in/wp-content/uploads/2024/06/online-learning.png"
@@ -196,8 +189,7 @@ get_header();
 												sizes="(max-width: 512px) 100vw, 512px">
 										</div>
 									</div>
-									<div
-										class="elementor-element elementor-element-64b0f32 elementor-widget elementor-widget-elementskit-funfact"
+									<div class="elementor-element elementor-element-64b0f32 elementor-widget elementor-widget-elementskit-funfact"
 										data-id="64b0f32" data-element_type="widget"
 										data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
 										data-widget_type="elementskit-funfact.default">
@@ -209,7 +201,8 @@ get_header();
 
 														<div class="funfact-content">
 															<div class="number-percentage-wraper">
-																<span class="number-percentage" data-value="20" data-animation-duration="3500"
+																<span class="number-percentage" data-value="20"
+																	data-animation-duration="3500"
 																	data-style="static">20</span>
 																+
 															</div>
@@ -233,66 +226,35 @@ get_header();
 	</section>
 	<!--end-->
 
-	<!--card-section-start-->
+	<!-- card-section-start -->
 	<section class="featured">
-		<div class="pt-5 courses-contain  mb-3">
+		<div class="pt-5 courses-contain mb-3">
 			<div class="container">
 				<div class="row g-5 justify-content-center m-auto">
-
-					<!-- Title -->
-					<!-- Feature item -->
-					<div class="col-sm-6 col-lg-4 position-relative card-banner  mb-xl-0 mt-4">
-						<div class="card card-body  p-5 h-100">
-							<!-- Svg image decoration -->
-							<figure>
-								<span class="img">
-									<img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Group 79.png'); ?>" alt="">
-
-								</span>
-							</figure>
-							<h5 class="mt-4">PDF & E-Book</h5>
-							<p class="mb-0">Automate and track emails to individuals or groups. Skilline’s built-in system helps
-								organize your organization</p>
+					<?php for ($i = 1; $i <= 3; $i++): ?>
+						<div class="col-sm-6 col-lg-4 position-relative card-banner mb-xl-0 mt-4">
+							<div class="card card-body p-5 h-100">
+								<figure>
+									<span class="img">
+										<img src="<?php echo esc_url(get_theme_mod("card_{$i}_image", get_template_directory_uri() . '/assets/img/Group 79.png')); ?>"
+											alt="">
+									</span>
+								</figure>
+								<h5 class="mt-4">
+									<?php echo esc_html(get_theme_mod("card_{$i}_title", 'PDF & E-Book')); ?>
+								</h5>
+								<p class="mb-0">
+									<?php echo esc_html(get_theme_mod("card_{$i}_description", 'Automate and track emails to individuals or groups. Skilline’s built-in system helps organize your organization.')); ?>
+								</p>
+							</div>
 						</div>
-					</div>
-
-					<!-- Feature item -->
-					<div class="col-sm-6 col-lg-4 position-relative card-banner  mb-xl-0 mt-4">
-						<div class="card card-body  p-5 h-100">
-							<!-- Svg image decoration -->
-							<figure>
-								<span class="img">
-									<img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/PDF%20&%20E-Book.svg'); ?>" alt="">
-
-								</span>
-							</figure>
-							<h5 class="mt-4">PDF & E-Book</h5>
-							<p class="mb-0">Automate and track emails to individuals or groups. Skilline’s built-in system helps
-								organize your organization</p>
-						</div>
-					</div>
-
-					<!-- Feature item -->
-
-					<div class="col-sm-6 col-lg-4 position-relative card-banner card-banner-last  mb-xl-0 mt-4">
-						<div class="card card-body  p-5 h-100">
-							<!-- Svg image decoration -->
-							<figure>
-								<span class="img">
-									<img src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/Group 79.png'); ?>" alt="">
-
-								</span>
-							</figure>
-							<h5 class="mt-4">PDF & E-Book</h5>
-							<p class="mb-0">Automate and track emails to individuals or groups. Skilline’s built-in system helps
-								organize your organization</p>
-						</div>
-					</div>
+					<?php endfor; ?>
 				</div>
 			</div>
 		</div>
 	</section>
-	<!---end-->
+	<!-- end -->
+
 
 	<!-- online-course -->
 	<section class="online-course-carousel">
@@ -307,10 +269,13 @@ get_header();
 						<div class="d-flex carousel-item-contains">
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -320,10 +285,13 @@ get_header();
 							</div>
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -333,10 +301,13 @@ get_header();
 							</div>
 							<div class="div image-block-div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -348,10 +319,13 @@ get_header();
 						<div class="d-flex carousel-item-contains carousel-items-contains-block">
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -361,10 +335,13 @@ get_header();
 							</div>
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -374,10 +351,13 @@ get_header();
 							</div>
 							<div class="div image-block-div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -392,10 +372,13 @@ get_header();
 						<div class="d-flex carousel-item-contains">
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -405,10 +388,13 @@ get_header();
 							</div>
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -418,7 +404,9 @@ get_header();
 							</div>
 							<div class="div image-block-div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
 									<div class="practice d-flex align-items-center justify-content-between">
@@ -433,10 +421,13 @@ get_header();
 						<div class="d-flex carousel-item-contains carousel-items-contains-block">
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -446,10 +437,13 @@ get_header();
 							</div>
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -459,7 +453,9 @@ get_header();
 							</div>
 							<div class="div image-block-div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
 									<div class="practice d-flex align-items-center justify-content-between">
@@ -476,10 +472,13 @@ get_header();
 						<div class="d-flex carousel-item-contains">
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -489,10 +488,13 @@ get_header();
 							</div>
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -502,10 +504,13 @@ get_header();
 							</div>
 							<div class="div image-block-div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -517,10 +522,13 @@ get_header();
 						<div class="d-flex carousel-item-contains carousel-items-contains-block">
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -530,10 +538,13 @@ get_header();
 							</div>
 							<div class="div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -543,10 +554,13 @@ get_header();
 							</div>
 							<div class="div image-block-div">
 								<div class="image-sec">
-									<img class="d-block w-100" src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>" alt="First slide">
+									<img class="d-block w-100"
+										src="<?php echo esc_url(get_template_directory_uri() . '/assets/img/image (1).png'); ?>"
+										alt="First slide">
 								</div>
 								<div class="image-text  mt-3">
-									<div class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
+									<div
+										class="practice d-flex align-items-center justify-content-between  flex-wrap  lg:flex-nowrap">
 										<h5>CCC Practice Set</h5>
 										<span>(Hindi/English) </span>
 									</div>
@@ -578,25 +592,31 @@ get_header();
 					<div class="col-md-6 text-section">
 						<div class="physical-text">
 							<h2 class="fw-bold">
-								"Unlock Your Potential: <span class="potential">Discover Expert Educational Videos on Our</span> YouTube Channel!"
+								<?php echo wp_kses_post(get_theme_mod('youtube_section_heading', 'Unlock Your Potential: <span class="potential">Discover Expert Educational Videos on Our</span> YouTube Channel!')); ?>
 							</h2>
 							<p>
-								Skilline’s school management software helps traditional and online schools manage scheduling,
-								attendance, payments and virtual classrooms all in one secure cloud-based system.
+								<?php echo esc_html(get_theme_mod('youtube_section_paragraph', 'Skilline’s school management software helps traditional and online schools manage scheduling, attendance, payments, and virtual classrooms all in one secure cloud-based system.')); ?>
 							</p>
-							<a href="#" class="learn-more bg-white text-primary d-flex align-items-center gap-2 border-1">
+							<a href="<?php echo esc_url(get_theme_mod('youtube_section_button_link', '#')); ?>"
+								class="learn-more bg-white text-primary d-flex align-items-center gap-2 border-1">
 								<span>
-									<svg width="27" height="21" viewBox="0 0 27 21" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-										<rect y="0.453682" width="27" height="19.9286" rx="5.14286" fill="url(#pattern0_191_283)" />
+									<svg width="27" height="21" viewBox="0 0 27 21" fill="none"
+										xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+										<rect y="0.453682" width="27" height="19.9286" rx="5.14286"
+											fill="url(#pattern0_191_283)" />
 										<defs>
-											<pattern id="pattern0_191_283" patternContentUnits="objectBoundingBox" width="1" height="1">
-												<use xlink:href="#image0_191_283" transform="matrix(0.0119048 0 0 0.016129 -0.0952381 -0.306452)" />
+											<pattern id="pattern0_191_283" patternContentUnits="objectBoundingBox"
+												width="1" height="1">
+												<use xlink:href="#image0_191_283"
+													transform="matrix(0.0119048 0 0 0.016129 -0.0952381 -0.306452)" />
 											</pattern>
-											<image id="image0_191_283" width="100" height="100" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEmElEQVR4nO2dXYhVVRTH/xpNWVlUGBS9KD2UH5UMmM1d69wopXqxzxktpo+3XsQo+oLg9ulTEFo5+RARQ0iQ9pBkA4YUMoUgPZRJ1kMNZYUaBqXigP3jnHvvMD2U3Tnr3r33af3g/zDMB6z9O/vMPufcvQ7gOI7jOI7jOI7jOI7jOI7jOI7jOI4TLazjbAouLFLH5RQsaOVqCvqL1HBDkfbXze81f675O83fvwVnha4nKrgcc1jHFaxBmGGIGR6mYj0Vm6jYQsUOCj6lYD8FP1Fwggoa53jxtxVfUTBOwQcUvE3Ba1S8SME6Ku6ioEbF/PyAQKpwBS5ghqUU3E3BExRspmJna4B/68Lgskf5lYp9FIxRMULFY8xwJwdwLZfhfMRCfgqg4B4q3msddfyf5iAF2yhYE+y0WMwCxUQEg8HIMpHPnt6JGMQZVLwSQeGMOoINBGZ3X4jLYAdSXu+2jAeDH3maWATD3ZExgLkUHAleoCYWwWGuxLn2QprXDOEL1CSz1l6IYncEhTHJCD6xv32hmAxemCabSdMrfmZYEkFRTDoZllhfBIYvShNOhiFLIU8HL0gTj+AZSyFvBS9Ik88WSyG7IiiIieczSyHfBC1m+CpyaH7oAS0Xwc92QhTHghbTGCQnT5LvbiRvnht+cGeWP9mPc8rLuAkXBy+mMcgpDh8k199PZrNCD3DnqePK8kJqWBSVkDb795APXRd+kDtJhpXlhWTQKIXknDpFjo2Sqy5JRci95YUobotWSJvfj5KbnyRv7As/6P8WwbpqPANpnEZIm4mvycdvjVnIC+WFCB5NRkib8e3k6gXVfIJIwfPJCcmJcZks2Goh5KUkhcS5TN5RXohiY9JCYlomC3ZZCBmphJAYlsmC8fJCBG9URkj4ZfJeixkyWjkh4ZbJ+yxmyDuVFdLrZbLgWxcS13XLAT9lxXTKEnxuMUP8n7qaSdltMUN82atmM2TMQohfGKqZkG3lhfitExqeskYthPjNRTUTsslCyCM9W4VoxW+/K54tL0TxQPBCGhV5QGWxLYEZVgUvpFGZR7hrygvJN/mHLqRRkQ85CFZYCPGPAamRkAxLywtZjouimiGHfozpCWCnM2ReaSGFFMEfwYVMRviMvLMcJzDLRojiQNBihivwYWuLO73ThHwUQUFMPDvthPiGHRoIedNSiG9p09JCnrIU4ps+taQQyw5BrGNxBOdgJp0aFlkK8cYBGlHjgEKKt9ZgCSEfm8oohHjzGcbVfKaO87w9E2Yi41BX2jMVUgT3Bf/nqInF4pb7aaRsCF6kJpORrsoohACzXQr+i4yXe9IEc0pMDXdQ8X0ERyGjiuC7fKNsz0T8TcpC9FGxOt+qVTQTDj0YGrSR8taiffpC9CEW8rbbrOEaCm4vNosKXqViOwVfUPBLwkf9kaLVuOLDqFuNz2hG5W8ryHB9a//7Wiqea/UCHqXi/eICVPAlBT906cHYsdZs/udm/M3e9ek34+8G7MeZU6+bUFw67TUUi6e9nqLeSvPrvCVh++cGcJm/rsJxHMdxHMdxHMdxHMdxHMdxHMdxHCTBXxp4UPpplArJAAAAAElFTkSuQmCC" />
+											<image id="image0_191_283" width="100" height="100"
+												xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEmElEQVR4nO2dXYhVVRTH/xpNWVlUGBS9KD2UH5UMmM1d69wopXqxzxktpo+3XsQo+oLg9ulTEFo5+RARQ0iQ9pBkA4YUMoUgPZRJ1kMNZYUaBqXigP3jnHvvMD2U3Tnr3r33af3g/zDMB6z9O/vMPufcvQ7gOI7jOI7jOI7jOI7jOI7jOI7jOI4TLazjbAouLFLH5RQsaOVqCvqL1HBDkfbXze81f675O83fvwVnha4nKrgcc1jHFaxBmGGIGR6mYj0Vm6jYQsUOCj6lYD8FP1Fwggoa53jxtxVfUTBOwQcUvE3Ba1S8SME6Ku6ioEbF/PyAQKpwBS5ghqUU3E3BExRspmJna4B/68Lgskf5lYp9FIxRMULFY8xwJwdwLZfhfMRCfgqg4B4q3msddfyf5iAF2yhYE+y0WMwCxUQEg8HIMpHPnt6JGMQZVLwSQeGMOoINBGZ3X4jLYAdSXu+2jAeDH3maWATD3ZExgLkUHAleoCYWwWGuxLn2QprXDOEL1CSz1l6IYncEhTHJCD6xv32hmAxemCabSdMrfmZYEkFRTDoZllhfBIYvShNOhiFLIU8HL0gTj+AZSyFvBS9Ik88WSyG7IiiIieczSyHfBC1m+CpyaH7oAS0Xwc92QhTHghbTGCQnT5LvbiRvnht+cGeWP9mPc8rLuAkXBy+mMcgpDh8k199PZrNCD3DnqePK8kJqWBSVkDb795APXRd+kDtJhpXlhWTQKIXknDpFjo2Sqy5JRci95YUobotWSJvfj5KbnyRv7As/6P8WwbpqPANpnEZIm4mvycdvjVnIC+WFCB5NRkib8e3k6gXVfIJIwfPJCcmJcZks2Goh5KUkhcS5TN5RXohiY9JCYlomC3ZZCBmphJAYlsmC8fJCBG9URkj4ZfJeixkyWjkh4ZbJ+yxmyDuVFdLrZbLgWxcS13XLAT9lxXTKEnxuMUP8n7qaSdltMUN82atmM2TMQohfGKqZkG3lhfitExqeskYthPjNRTUTsslCyCM9W4VoxW+/K54tL0TxQPBCGhV5QGWxLYEZVgUvpFGZR7hrygvJN/mHLqRRkQ85CFZYCPGPAamRkAxLywtZjouimiGHfozpCWCnM2ReaSGFFMEfwYVMRviMvLMcJzDLRojiQNBihivwYWuLO73ThHwUQUFMPDvthPiGHRoIedNSiG9p09JCnrIU4ps+taQQyw5BrGNxBOdgJp0aFlkK8cYBGlHjgEKKt9ZgCSEfm8oohHjzGcbVfKaO87w9E2Yi41BX2jMVUgT3Bf/nqInF4pb7aaRsCF6kJpORrsoohACzXQr+i4yXe9IEc0pMDXdQ8X0ERyGjiuC7fKNsz0T8TcpC9FGxOt+qVTQTDj0YGrSR8taiffpC9CEW8rbbrOEaCm4vNosKXqViOwVfUPBLwkf9kaLVuOLDqFuNz2hG5W8ryHB9a//7Wiqea/UCHqXi/eICVPAlBT906cHYsdZs/udm/M3e9ek34+8G7MeZU6+bUFw67TUUi6e9nqLeSvPrvCVh++cGcJm/rsJxHMdxHMdxHMdxHMdxHMdxHMdxHCTBXxp4UPpplArJAAAAAElFTkSuQmCC" />
 										</defs>
 									</svg>
 								</span>
-								<span class="text-capitalize text-black text">subscribe now</span>
+								<span
+									class="text-capitalize text-black text"><?php echo esc_html(get_theme_mod('youtube_section_button_text', 'Subscribe Now')); ?></span>
 							</a>
 						</div>
 					</div>
@@ -604,7 +624,12 @@ get_header();
 					<div class="col-md-6 image-section">
 						<div class="image-section-left"></div>
 						<div class="sample-image">
-							<iframe width="666" height="443" src="https://www.youtube.com/embed/9y2sOJpr2k4?si=YiifAmmm9tdydJS8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+							<iframe width="666" height="443"
+								src="<?php echo esc_url(get_theme_mod('youtube_section_video_link', 'https://www.youtube.com/embed/9y2sOJpr2k4')); ?>"
+								title="YouTube video player" frameborder="0"
+								allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+								allowfullscreen>
+							</iframe>
 						</div>
 						<div class="image-section-right"></div>
 					</div>
@@ -631,19 +656,18 @@ get_header();
 					data-id="b99e791" data-element_type="section"
 					data-settings="{&quot;ekit_has_onepagescroll_dot&quot;:&quot;yes&quot;}">
 					<div class="elementor-container elementor-column-gap-no">
-						<div
-							class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-6316007"
+						<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-6316007"
 							data-id="6316007" data-element_type="column">
 							<div class="elementor-widget-wrap elementor-element-populated">
-								<div
-									class="elementor-element elementor-element-1e01026 elementor-widget elementor-widget-elementskit-simple-tab"
+								<div class="elementor-element elementor-element-1e01026 elementor-widget elementor-widget-elementskit-simple-tab"
 									data-id="1e01026" data-element_type="widget"
 									data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}"
 									data-widget_type="elementskit-simple-tab.default">
 									<div class="elementor-widget-container">
 										<div class="ekit-wid-con">
 											<div class="elementkit-tab-wraper vertical elementskit-fitcontent-tab">
-												<ul class="nav nav-tabs elementkit-tab-nav d-flex flex-column gap-0 align-items-center ">
+												<ul
+													class="nav nav-tabs elementkit-tab-nav d-flex flex-column gap-0 align-items-center ">
 													<li class="elementkit-nav-item" id="tab1">
 														<a class="elementkit-nav-link left-pos" data-toggle="tab"
 															href="#content-9376319672b01a39d6c9" aria-expanded="true">
@@ -663,8 +687,8 @@ get_header();
 														</a>
 													</li>
 													<li class="elementkit-nav-item" id="tab4">
-														<a class="elementkit-nav-link left-pos active show" data-toggle="tab"
-															href="#content-d257262672b01a39d6c9">
+														<a class="elementkit-nav-link left-pos active show"
+															data-toggle="tab" href="#content-d257262672b01a39d6c9">
 															A Level
 														</a>
 													</li>
@@ -673,54 +697,77 @@ get_header();
 												<!-- Tab Content -->
 												<div class="tab-content">
 													<div class="tab-pane fade" id="content-9376319672b01a39d6c9">
-														<div class="extension d-flex align-items-center justify-content-between w-100">
+														<div
+															class="extension d-flex align-items-center justify-content-between w-100">
 															<div class="element-nav-part">
 																<h3>CCC Part 1</h3>
 																<ul class="tab-content-element ps-0">
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of file extensions</a>
+																		<a href="" class="text-decoration-none">Types of
+																			file extensions</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files and Folder Management</a>
+																		<a href="" class="text-decoration-none">Files
+																			and Folder Management</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+																		<a href="" class="text-decoration-none">Adding,
+																			removing & Sharing Printers</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+																		<a href="" class="text-decoration-none">To Add
+																			or Remove Program and features</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Operating System Simple Setting</a>
+																		<a href=""
+																			class="text-decoration-none">Operating
+																			System Simple Setting</a>
 																	</li>
 																</ul>
 															</div>
 															<div class="element-nav-part">
 																<h3>CCC Part 1</h3>
 																<ul class="tab-content-element ps-0">
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of file extensions</a>
+																		<a href="" class="text-decoration-none">Types of
+																			file extensions</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files and Folder Management</a>
+																		<a href="" class="text-decoration-none">Files
+																			and Folder Management</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+																		<a href="" class="text-decoration-none">Adding,
+																			removing & Sharing Printers</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+																		<a href="" class="text-decoration-none">To Add
+																			or Remove Program and features</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Operating System Simple Setting</a>
+																		<a href=""
+																			class="text-decoration-none">Operating
+																			System Simple Setting</a>
 																	</li>
 																</ul>
 															</div>
@@ -728,54 +775,77 @@ get_header();
 													</div>
 
 													<div class="tab-pane fade" id="content-864e8e6672b01a39d6c9">
-														<div class="extension d-flex align-items-center justify-content-between w-100">
+														<div
+															class="extension d-flex align-items-center justify-content-between w-100">
 															<div class="element-nav-part">
 																<h3>CCC+ Part 2</h3>
 																<ul class="tab-content-element ps-0">
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of file extensions</a>
+																		<a href="" class="text-decoration-none">Types of
+																			file extensions</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files and Folder Management</a>
+																		<a href="" class="text-decoration-none">Files
+																			and Folder Management</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+																		<a href="" class="text-decoration-none">Adding,
+																			removing & Sharing Printers</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+																		<a href="" class="text-decoration-none">To Add
+																			or Remove Program and features</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Operating System Simple Setting</a>
+																		<a href=""
+																			class="text-decoration-none">Operating
+																			System Simple Setting</a>
 																	</li>
 																</ul>
 															</div>
 															<div class="element-nav-part">
 																<h3>CCC+ Part 2</h3>
 																<ul class="tab-content-element ps-0">
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of file extensions</a>
+																		<a href="" class="text-decoration-none">Types of
+																			file extensions</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files and Folder Management</a>
+																		<a href="" class="text-decoration-none">Files
+																			and Folder Management</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+																		<a href="" class="text-decoration-none">Adding,
+																			removing & Sharing Printers</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+																		<a href="" class="text-decoration-none">To Add
+																			or Remove Program and features</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Operating System Simple Setting</a>
+																		<a href=""
+																			class="text-decoration-none">Operating
+																			System Simple Setting</a>
 																	</li>
 																</ul>
 															</div>
@@ -783,109 +853,156 @@ get_header();
 													</div>
 
 													<div class="tab-pane fade" id="content-11e0a16672b01a39d6c9">
-														<div class="extension d-flex align-items-center  justify-content-between w-100">
+														<div
+															class="extension d-flex align-items-center  justify-content-between w-100">
 															<div class="element-nav-part">
 																<h3>O Level Part 3</h3>
 																<ul class="tab-content-element ps-0">
-																	<li class="list-unstyled d-flex align-items-center gap-3">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of file extensions</a>
+																		<a href="" class="text-decoration-none">Types of
+																			file extensions</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files and Folder Management</a>
+																		<a href="" class="text-decoration-none">Files
+																			and Folder Management</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+																		<a href="" class="text-decoration-none">Adding,
+																			removing & Sharing Printers</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+																		<a href="" class="text-decoration-none">To Add
+																			or Remove Program and features</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Operating System Simple Setting</a>
+																		<a href=""
+																			class="text-decoration-none">Operating
+																			System Simple Setting</a>
 																	</li>
 																</ul>
 															</div>
 															<div class="element-nav-part">
 																<h3>O Level Part 3</h3>
 																<ul class="tab-content-element ps-0">
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of file extensions</a>
+																		<a href="" class="text-decoration-none">Types of
+																			file extensions</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files and Folder Management</a>
+																		<a href="" class="text-decoration-none">Files
+																			and Folder Management</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+																		<a href="" class="text-decoration-none">Adding,
+																			removing & Sharing Printers</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+																		<a href="" class="text-decoration-none">To Add
+																			or Remove Program and features</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Operating System Simple Setting</a>
+																		<a href=""
+																			class="text-decoration-none">Operating
+																			System Simple Setting</a>
 																	</li>
 																</ul>
 															</div>
 														</div>
 													</div>
 
-													<div class="tab-pane fade show active" id="content-d257262672b01a39d6c9">
-														<div class="extension d-flex align-items-center justify-content-between w-100">
+													<div class="tab-pane fade show active"
+														id="content-d257262672b01a39d6c9">
+														<div
+															class="extension d-flex align-items-center justify-content-between w-100">
 															<div class="element-nav-part">
 																<h3>A Level Part 1</h3>
 																<ul class="tab-content-element ps-0">
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of file extensions</a>
+																		<a href="" class="text-decoration-none">Types of
+																			file extensions</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files and Folder Management</a>
+																		<a href="" class="text-decoration-none">Files
+																			and Folder Management</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+																		<a href="" class="text-decoration-none">Adding,
+																			removing & Sharing Printers</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+																		<a href="" class="text-decoration-none">To Add
+																			or Remove Program and features</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Operating System Simple Setting</a>
+																		<a href=""
+																			class="text-decoration-none">Operating
+																			System Simple Setting</a>
 																	</li>
 																</ul>
 															</div>
 															<div class="element-nav-part">
 																<h3>A Level Part 1</h3>
 																<ul class="tab-content-element ps-0">
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Types of file extensions</a>
+																		<a href="" class="text-decoration-none">Types of
+																			file extensions</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Files and Folder Management</a>
+																		<a href="" class="text-decoration-none">Files
+																			and Folder Management</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Adding, removing & Sharing Printers</a>
+																		<a href="" class="text-decoration-none">Adding,
+																			removing & Sharing Printers</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">To Add or Remove Program and features</a>
+																		<a href="" class="text-decoration-none">To Add
+																			or Remove Program and features</a>
 																	</li>
-																	<li class="list-unstyled d-flex align-items-center gap-3 mt-2">
+																	<li
+																		class="list-unstyled d-flex align-items-center gap-3 mt-2">
 																		<img src="images/Folder.png" alt="">
-																		<a href="" class="text-decoration-none">Operating System Simple Setting</a>
+																		<a href=""
+																			class="text-decoration-none">Operating
+																			System Simple Setting</a>
 																	</li>
 																</ul>
 															</div>
@@ -904,13 +1021,15 @@ get_header();
 
 			<div id="menu2" class="tab-pane fade">
 				<h3>Menu 2</h3>
-				<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem
+				<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium,
+					totam rem
 					aperiam.</p>
 			</div>
 
 			<div id="menu3" class="tab-pane fade">
 				<h3>Menu 3</h3>
-				<p>Eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+				<p>Eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+				</p>
 			</div>
 		</div>
 	</div>
@@ -1040,7 +1159,8 @@ get_header();
 
 							<!-- Image -->
 
-							<svg width="600" height="600" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<svg width="600" height="600" viewBox="0 0 600 600" fill="none"
+								xmlns="http://www.w3.org/2000/svg">
 								<g clip-path="url(#clip0_1_1903)">
 									<path
 										d="M79.1752 556.311C77.6044 554.964 74.1004 550.696 76.8028 545.73C77.794 543.91 79.8976 543.01 81.802 542.208C83.7064 541.407 85.708 540.709 87.2836 539.369C90.256 536.841 91.0756 532.639 93.0484 529.266C95.3128 525.394 99.5404 522.493 104.007 522.696C109.121 522.929 113.387 527.106 115.32 531.869C117.254 536.632 117.322 541.92 117.362 547.063C117.384 549.907 117.257 553.114 115.169 555.034C113.244 556.805 110.345 556.827 107.736 556.746C98.4196 556.459 89.1028 556.174 79.786 555.888"
@@ -1068,18 +1188,23 @@ get_header();
 									<path
 										d="M278.344 467.933C278.344 469.278 277.253 470.369 275.908 470.369C274.562 470.369 273.472 469.278 273.472 467.933C273.472 466.587 274.562 465.497 275.908 465.497C277.253 465.497 278.344 466.586 278.344 467.933Z"
 										fill="#E0E0E0" />
-									<path d="M204.172 511.227L194.45 565.89H199.918L217.84 511.227H204.172Z" fill="#E0E0E0" />
-									<path d="M357.031 511.227L365.16 565.985H359.693L343.363 511.227H357.031Z" fill="#E0E0E0" />
-									<path d="M393.528 511.227L402.736 565.985H397.269L379.858 511.227H393.528Z" fill="#E0E0E0" />
+									<path d="M204.172 511.227L194.45 565.89H199.918L217.84 511.227H204.172Z"
+										fill="#E0E0E0" />
+									<path d="M357.031 511.227L365.16 565.985H359.693L343.363 511.227H357.031Z"
+										fill="#E0E0E0" />
+									<path d="M393.528 511.227L402.736 565.985H397.269L379.858 511.227H393.528Z"
+										fill="#E0E0E0" />
 									<path
 										d="M278.18 492.574C278.18 493.919 277.09 495.01 275.744 495.01C274.399 495.01 273.308 493.919 273.308 492.574C273.308 491.228 274.399 490.138 275.744 490.138C277.09 490.138 278.18 491.228 278.18 492.574Z"
 										fill="#E0E0E0" />
 									<path
 										d="M186.507 479.961C206.732 479.961 226.957 479.961 247.182 479.961C279.137 479.961 311.09 479.961 343.045 479.961C350.466 479.961 357.887 479.961 365.307 479.961C365.612 479.961 365.613 479.487 365.307 479.487C345.083 479.487 324.858 479.487 304.633 479.487C272.678 479.487 240.725 479.487 208.77 479.487C201.349 479.487 193.928 479.487 186.507 479.487C186.203 479.487 186.201 479.961 186.507 479.961Z"
 										fill="#E0E0E0" />
-									<path d="M313.412 394.622L313.351 383.003L256.269 383.305L256.331 394.925L313.412 394.622Z"
+									<path
+										d="M313.412 394.622L313.351 383.003L256.269 383.305L256.331 394.925L313.412 394.622Z"
 										fill="#E0E0E0" />
-									<path d="M320.265 423.925L320.169 405.87L256.549 406.207L256.644 424.262L320.265 423.925Z"
+									<path
+										d="M320.265 423.925L320.169 405.87L256.549 406.207L256.644 424.262L320.265 423.925Z"
 										fill="#F5F5F5" />
 									<path
 										d="M308.01 423.792C307.839 423.792 307.701 419.751 307.701 414.765C307.701 409.777 307.839 405.736 308.01 405.736C308.18 405.736 308.318 409.777 308.318 414.765C308.319 419.751 308.181 423.792 308.01 423.792Z"
@@ -1096,7 +1221,8 @@ get_header();
 									<path
 										d="M274.723 415.055C274.723 414.882 281.141 414.742 289.057 414.742C296.975 414.742 303.393 414.882 303.393 415.055C303.393 415.228 296.975 415.368 289.057 415.368C281.141 415.368 274.723 415.228 274.723 415.055Z"
 										fill="#E0E0E0" />
-									<path d="M344.162 405.772L344.101 394.152L265.594 394.568L265.656 406.188L344.162 405.772Z"
+									<path
+										d="M344.162 405.772L344.101 394.152L265.594 394.568L265.656 406.188L344.162 405.772Z"
 										fill="#EBEBEB" />
 									<path
 										d="M332.92 404.317C330.871 404.317 329.209 402.635 329.209 400.559C329.209 398.483 330.87 396.801 332.92 396.801C334.969 396.801 336.63 398.483 336.63 400.559C336.629 402.635 334.968 404.317 332.92 404.317Z"
@@ -1183,7 +1309,8 @@ get_header();
 									<path
 										d="M536.63 495.416C544.3 490.915 552.16 493.009 552.16 493.009C543.57 497.565 536.63 495.416 536.63 495.416Z"
 										fill="#EBEBEB" />
-									<path d="M484.22 519.978L490.895 563.847H529.678L538.679 520.613L484.22 519.978Z" fill="#EBEBEB" />
+									<path d="M484.22 519.978L490.895 563.847H529.678L538.679 520.613L484.22 519.978Z"
+										fill="#EBEBEB" />
 									<path
 										d="M533.256 548.093C533.256 548.219 523.319 548.321 511.062 548.321C498.802 548.321 488.867 548.219 488.867 548.093C488.867 547.967 498.803 547.865 511.062 547.865C523.319 547.866 533.256 547.968 533.256 548.093Z"
 										fill="#FAFAFA" />
@@ -1512,9 +1639,11 @@ get_header();
 									<path
 										d="M422.571 118.583L402.354 142.853L402.353 142.851C399.038 140.09 398.591 135.165 401.351 131.851L411.571 119.582C414.332 116.269 419.257 115.821 422.571 118.583Z"
 										fill="#F16422" />
-									<path d="M425.572 114.34L398.438 146.909L414.113 159.969L441.247 127.4L425.572 114.34Z"
+									<path
+										d="M425.572 114.34L398.438 146.909L414.113 159.969L441.247 127.4L425.572 114.34Z"
 										fill="#263238" />
-									<path d="M425.599 122.575L406.401 145.618L414.086 152.02L433.284 128.978L425.599 122.575Z"
+									<path
+										d="M425.599 122.575L406.401 145.618L414.086 152.02L433.284 128.978L425.599 122.575Z"
 										fill="#455A64" />
 									<path
 										d="M366.967 92.5968L374.535 94.4171L380.325 89.2151L380.932 96.9756L387.67 100.876L380.476 103.85L378.849 111.463L373.797 105.541L366.055 106.346L370.125 99.7116L366.967 92.5968Z"
@@ -1534,7 +1663,8 @@ get_header();
 									<path
 										d="M400.843 133.204C400.849 133.205 400.87 133.132 400.906 132.988C400.936 132.842 401.005 132.631 401.042 132.347C401.131 131.783 401.185 130.936 401.017 129.89C400.845 128.851 400.448 127.606 399.631 126.4C398.842 125.188 397.6 124.028 395.976 123.337L396.016 123.516C396.661 122.8 397.341 122.045 397.958 121.189C398.569 120.335 399.128 119.372 399.415 118.28C399.654 117.362 399.684 116.405 399.48 115.517C399.282 114.63 398.824 113.818 398.172 113.261L398.085 113.188L398.011 113.273C395.595 116.072 393.511 118.487 392.013 120.223C391.291 121.074 390.71 121.758 390.292 122.249C390.105 122.474 389.956 122.656 389.84 122.796C389.739 122.922 389.689 122.989 389.694 122.994C389.698 122.999 389.758 122.94 389.87 122.822C389.992 122.689 390.152 122.515 390.35 122.299C390.778 121.819 391.376 121.15 392.12 120.317C393.634 118.595 395.74 116.198 398.182 113.422L398.023 113.434C398.631 113.958 399.061 114.721 399.249 115.568C399.442 116.414 399.414 117.337 399.183 118.22C398.908 119.269 398.365 120.211 397.766 121.051C397.161 121.894 396.489 122.646 395.848 123.366L395.744 123.484L395.889 123.545C397.467 124.207 398.689 125.326 399.472 126.505C400.285 127.678 400.692 128.894 400.879 129.913C401.062 130.938 401.032 131.774 400.966 132.336C400.893 132.898 400.825 133.2 400.843 133.204Z"
 										fill="#F16422" />
-									<path d="M401.24 132.519C404.66 128.01 408.876 123.338 412.297 118.828L401.24 132.519Z"
+									<path
+										d="M401.24 132.519C404.66 128.01 408.876 123.338 412.297 118.828L401.24 132.519Z"
 										fill="#F16422" />
 									<path
 										d="M412.297 118.829C412.446 118.938 410.142 122.156 407.01 125.874C405.529 127.627 404.187 129.216 402.998 130.625C401.964 131.833 401.312 132.574 401.241 132.521C401.093 132.412 403.396 129.194 406.53 125.476C408.009 123.724 409.351 122.135 410.541 120.726C411.573 119.515 412.226 118.775 412.297 118.829Z"
@@ -1613,7 +1743,8 @@ get_header();
 											fill="black" />
 									</g>
 									<g opacity="0.3">
-										<path d="M216.043 227.86L218.671 224.651L220.684 226.354L217.858 229.285L216.043 227.86Z"
+										<path
+											d="M216.043 227.86L218.671 224.651L220.684 226.354L217.858 229.285L216.043 227.86Z"
 											fill="white" />
 									</g>
 									<path
@@ -1632,7 +1763,8 @@ get_header();
 										d="M221.704 243.32C221.553 243.228 221.825 242.526 222.046 241.652C222.276 240.781 222.377 240.036 222.555 240.028C222.722 240.013 222.906 240.833 222.651 241.808C222.401 242.786 221.843 243.414 221.704 243.32Z"
 										fill="white" />
 									<g opacity="0.3">
-										<path d="M211.021 233.575V244.65H208.458V235.632H206.242V233.575H211.021Z" fill="black" />
+										<path d="M211.021 233.575V244.65H208.458V235.632H206.242V233.575H211.021Z"
+											fill="black" />
 									</g>
 									<path
 										d="M208.033 257.11C205.743 256.163 197.571 255.168 197.571 255.168L198.219 251.405C198.219 251.405 202.801 250.037 204.037 248.047C205.273 246.058 204.136 243.898 204.136 243.898L201.603 244.624C202.867 243.325 202.141 240.792 202.141 240.792L199.324 241.391C201.124 239.656 199.608 238.123 199.608 238.123L197.42 238.836C198.747 237.397 196.398 235.829 196.398 235.829C196.398 235.829 186.459 243.575 185.809 244.64C185.16 245.706 186.591 248.557 186.591 248.557C186.591 248.557 185.2 250.138 185.13 251.803C185.059 253.469 187.161 254.076 187.161 254.076C187.161 254.076 186.936 255.332 187.336 256.702C187.738 258.071 194.336 261.89 194.336 261.89L203.013 270.634L211.736 258.707C211.736 258.707 210.322 258.055 208.033 257.11Z"
@@ -1691,7 +1823,8 @@ get_header();
 					<!-- List -->
 					<ul class="list-group list-group-borderless mt-4 ms-0">
 						<li class="d-flex fw-normal mb-0 flex align-items-center gap-3">
-							<svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<svg width="33" height="32" viewBox="0 0 33 32" fill="none"
+								xmlns="http://www.w3.org/2000/svg">
 								<circle cx="16.5" cy="16" r="16" fill="white" />
 								<path
 									d="M10.9 15.2C11.7825 15.2 12.5 14.4227 12.5 13.4667C12.5 12.5106 11.7825 11.7333 10.9 11.7333C10.0175 11.7333 9.3 12.5106 9.3 13.4667C9.3 14.4227 10.0175 15.2 10.9 15.2ZM22.1 15.2C22.9825 15.2 23.7 14.4227 23.7 13.4667C23.7 12.5106 22.9825 11.7333 22.1 11.7333C21.2175 11.7333 20.5 12.5106 20.5 13.4667C20.5 14.4227 21.2175 15.2 22.1 15.2ZM22.9 16.0667H21.3C20.86 16.0667 20.4625 16.259 20.1725 16.5704C21.18 17.169 21.895 18.2496 22.05 19.5333H23.7C24.1425 19.5333 24.5 19.146 24.5 18.6667V17.8C24.5 16.844 23.7825 16.0667 22.9 16.0667ZM16.5 16.0667C18.0475 16.0667 19.3 14.7098 19.3 13.0333C19.3 11.3569 18.0475 10 16.5 10C14.9525 10 13.7 11.3569 13.7 13.0333C13.7 14.7098 14.9525 16.0667 16.5 16.0667ZM18.42 16.9333H18.2125C17.6925 17.2042 17.115 17.3667 16.5 17.3667C15.885 17.3667 15.31 17.2042 14.7875 16.9333H14.58C12.99 16.9333 11.7 18.3308 11.7 20.0533V20.8333C11.7 21.551 12.2375 22.1333 12.9 22.1333H20.1C20.7625 22.1333 21.3 21.551 21.3 20.8333V20.0533C21.3 18.3308 20.01 16.9333 18.42 16.9333ZM12.8275 16.5704C12.5375 16.259 12.14 16.0667 11.7 16.0667H10.1C9.2175 16.0667 8.5 16.844 8.5 17.8V18.6667C8.5 19.146 8.8575 19.5333 9.3 19.5333H10.9475C11.105 18.2496 11.82 17.169 12.8275 16.5704Z"
@@ -1700,16 +1833,19 @@ get_header();
 							<span>Received Creator Award.</span>
 						</li>
 						<li class=" d-flex align-items-center fw-normal mb-0 gap-3">
-							<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<svg width="32" height="32" viewBox="0 0 32 32" fill="none"
+								xmlns="http://www.w3.org/2000/svg">
 								<circle cx="16" cy="16" r="16" fill="white" />
-								<rect x="12.3198" y="12.2" width="10.6667" height="10.6667" rx="1.07121" fill="#2F327D" />
+								<rect x="12.3198" y="12.2" width="10.6667" height="10.6667" rx="1.07121"
+									fill="#2F327D" />
 								<rect x="8" y="9" width="11.3197" height="11.3197" rx="1.07121" fill="#F48C06" />
 							</svg>
 							<span>1093 Live Watching. [O Level Record]</span>
 						</li>
 						<li class="d-flex align-items-center fw-normal mb-0 gap-3">
 
-							<svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<svg width="33" height="32" viewBox="0 0 33 32" fill="none"
+								xmlns="http://www.w3.org/2000/svg">
 								<circle cx="16.5" cy="16" r="16" fill="white" />
 								<path
 									d="M10.9 15.2C11.7825 15.2 12.5 14.4227 12.5 13.4667C12.5 12.5106 11.7825 11.7333 10.9 11.7333C10.0175 11.7333 9.3 12.5106 9.3 13.4667C9.3 14.4227 10.0175 15.2 10.9 15.2ZM22.1 15.2C22.9825 15.2 23.7 14.4227 23.7 13.4667C23.7 12.5106 22.9825 11.7333 22.1 11.7333C21.2175 11.7333 20.5 12.5106 20.5 13.4667C20.5 14.4227 21.2175 15.2 22.1 15.2ZM22.9 16.0667H21.3C20.86 16.0667 20.4625 16.259 20.1725 16.5704C21.18 17.169 21.895 18.2496 22.05 19.5333H23.7C24.1425 19.5333 24.5 19.146 24.5 18.6667V17.8C24.5 16.844 23.7825 16.0667 22.9 16.0667ZM16.5 16.0667C18.0475 16.0667 19.3 14.7098 19.3 13.0333C19.3 11.3569 18.0475 10 16.5 10C14.9525 10 13.7 11.3569 13.7 13.0333C13.7 14.7098 14.9525 16.0667 16.5 16.0667ZM18.42 16.9333H18.2125C17.6925 17.2042 17.115 17.3667 16.5 17.3667C15.885 17.3667 15.31 17.2042 14.7875 16.9333H14.58C12.99 16.9333 11.7 18.3308 11.7 20.0533V20.8333C11.7 21.551 12.2375 22.1333 12.9 22.1333H20.1C20.7625 22.1333 21.3 21.551 21.3 20.8333V20.0533C21.3 18.3308 20.01 16.9333 18.42 16.9333ZM12.8275 16.5704C12.5375 16.259 12.14 16.0667 11.7 16.0667H10.1C9.2175 16.0667 8.5 16.844 8.5 17.8V18.6667C8.5 19.146 8.8575 19.5333 9.3 19.5333H10.9475C11.105 18.2496 11.82 17.169 12.8275 16.5704Z"
@@ -1720,7 +1856,8 @@ get_header();
 							<span>Thousands of Students Completed their O Level Course via our content.</span>
 						</li>
 						<li class=" d-flex align-items-center fw-normal mb-0 gap-3">
-							<svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<svg width="33" height="32" viewBox="0 0 33 32" fill="none"
+								xmlns="http://www.w3.org/2000/svg">
 								<circle cx="16.5" cy="16" r="16" fill="white" />
 								<path
 									d="M10.9 15.2C11.7825 15.2 12.5 14.4227 12.5 13.4667C12.5 12.5106 11.7825 11.7333 10.9 11.7333C10.0175 11.7333 9.3 12.5106 9.3 13.4667C9.3 14.4227 10.0175 15.2 10.9 15.2ZM22.1 15.2C22.9825 15.2 23.7 14.4227 23.7 13.4667C23.7 12.5106 22.9825 11.7333 22.1 11.7333C21.2175 11.7333 20.5 12.5106 20.5 13.4667C20.5 14.4227 21.2175 15.2 22.1 15.2ZM22.9 16.0667H21.3C20.86 16.0667 20.4625 16.259 20.1725 16.5704C21.18 17.169 21.895 18.2496 22.05 19.5333H23.7C24.1425 19.5333 24.5 19.146 24.5 18.6667V17.8C24.5 16.844 23.7825 16.0667 22.9 16.0667ZM16.5 16.0667C18.0475 16.0667 19.3 14.7098 19.3 13.0333C19.3 11.3569 18.0475 10 16.5 10C14.9525 10 13.7 11.3569 13.7 13.0333C13.7 14.7098 14.9525 16.0667 16.5 16.0667ZM18.42 16.9333H18.2125C17.6925 17.2042 17.115 17.3667 16.5 17.3667C15.885 17.3667 15.31 17.2042 14.7875 16.9333H14.58C12.99 16.9333 11.7 18.3308 11.7 20.0533V20.8333C11.7 21.551 12.2375 22.1333 12.9 22.1333H20.1C20.7625 22.1333 21.3 21.551 21.3 20.8333V20.0533C21.3 18.3308 20.01 16.9333 18.42 16.9333ZM12.8275 16.5704C12.5375 16.259 12.14 16.0667 11.7 16.0667H10.1C9.2175 16.0667 8.5 16.844 8.5 17.8V18.6667C8.5 19.146 8.8575 19.5333 9.3 19.5333H10.9475C11.105 18.2496 11.82 17.169 12.8275 16.5704Z"
@@ -1736,64 +1873,38 @@ get_header();
 	</section>
 	<!---achivement-container end ----->
 
-	<!--meat our team-->
+	
+	<!-- Meet Our Team -->
 	<div class="meat-our-team">
 		<div class="container">
-			<!-- Row with four columns -->
+			<!-- Section Title -->
 			<div class="d-flex align-items-center justify-content-center">
-				<h3 class="meat-team-text m-0">Meet Our Team</h3>
+				<h3 class="meat-team-text m-0"><?php echo esc_html__('Meet Our Team', 'gyanxp'); ?></h3>
 			</div>
+
+			<!-- Team Members -->
 			<div class="row mt-4">
-				<!-- Column 1 -->
-				<div class="col-lg-3 col-md-3 col-sm-6 mb-3">
-					<div class="our-team-img">
-						<img src="<?php echo esc_url(url: get_template_directory_uri() . '/assets/img/team.png'); ?>" alt="" class="w-100">
+				<?php for ($i = 1; $i <= 4; $i++): ?>
+					<div class="col-lg-3 col-md-3 col-sm-6 mb-3">
+						<div class="our-team-img">
+							<img src="<?php echo esc_url(get_theme_mod("team_member_{$i}_image", get_template_directory_uri() . '/assets/img/team.png')); ?>"
+								alt="<?php echo esc_attr(get_theme_mod("team_member_{$i}_name", __("Team Member $i", 'gyanxp'))); ?>"
+								class="w-100">
+						</div>
+						<div class="team-text mt-3 text-center text-lg-start">
+							<h6 class="mb-1 mt-1">
+								<?php echo esc_html(get_theme_mod("team_member_{$i}_role", __('Role', 'gyanxp'))); ?></h6>
+							<h4 class="mb-1 mt-1">
+								<?php echo esc_html(get_theme_mod("team_member_{$i}_name", __("Team Member $i", 'gyanxp'))); ?>
+							</h4>
+							<span><?php echo esc_html(get_theme_mod("team_member_{$i}_description", __('Short description about the member.', 'gyanxp'))); ?></span>
+						</div>
 					</div>
-					<div class="team-text mt-3 text-center text-lg-start">
-						<h6 class="mb-1 mt-1">Founder</h6>
-						<h4 class="mb-1 mt-1">Er. Balmukund Maurya</h4>
-						<span>Ass. Professor, M.A., B.Tech.</span>
-					</div>
-				</div>
-
-				<!-- Column 2 -->
-				<div class="col-lg-3 col-md-3 col-sm-6 mb-3">
-					<div class="our-team-img">
-						<img src="<?php echo esc_url(url: get_template_directory_uri() . '/assets/img/team2.png'); ?>" alt="" class="w-100">
-					</div>
-					<div class="team-text mt-3 text-center text-lg-start">
-						<h6 class="mb-1 mt-1">Founder</h6>
-						<h4 class="mb-1 mt-1">Er. Balmukund Maurya</h4>
-						<span>Ass. Professor, M.A., B.Tech.</span>
-					</div>
-				</div>
-
-				<!-- Column 3 -->
-				<div class="col-lg-3 col-md-3 col-sm-6 mb-3">
-					<div class="our-team-img">
-						<img src="<?php echo esc_url(url: get_template_directory_uri() . '/assets/img/team3.png'); ?>" alt="" class="w-100">
-					</div>
-					<div class="team-text mt-3 text-center text-lg-start">
-						<h6 class="mb-1 mt-1">Founder</h6>
-						<h4 class="mb-1 mt-1">Er. Balmukund Maurya</h4>
-						<span>Ass. Professor, M.A., B.Tech.</span>
-					</div>
-				</div>
-
-				<!-- Column 4 -->
-				<div class="col-lg-3 col-md-3 col-sm-6 mb-3">
-					<div class="our-team-img">
-						<img src="<?php echo esc_url(url: get_template_directory_uri() . '/assets/img/teaam4.png'); ?>" alt="" class="w-100">
-					</div>
-					<div class="team-text mt-3 text-center text-lg-start">
-						<h6>Founder</h6>
-						<h4>Er. Balmukund Maurya</h4>
-						<span>Ass. Professor, M.A., B.Tech.</span>
-					</div>
-				</div>
+				<?php endfor; ?>
 			</div>
 		</div>
 	</div>
+
 	<!---testimonial start-->
 	<div
 		class="testimonial-container mb-md-5 d-md-flex justify-content-md-between max-w-screen-1xl align-items-center app-store-px-2 app-store-md:px-8 app-store-md:m-auto app-store-grid app-store-gap-4 app-store-grid-cols-1 app-store-xl:grid-cols-2 app-store-mt-4 container">
@@ -1818,7 +1929,8 @@ get_header();
 					<button class="btn btn-custom d-flex align-items-center">
 						<span class="btn-text">Write your assessment</span>
 						<span class="btn-svg">
-							<svg xmlns="http://www.w3.org/2000/svg" width="80" height="81" viewBox="0 0 80 81" fill="none">
+							<svg xmlns="http://www.w3.org/2000/svg" width="80" height="81" viewBox="0 0 80 81"
+								fill="none">
 								<circle cx="40" cy="40.4934" r="39.5" stroke="#F16422" />
 								<path
 									d="M52.7071 41.2005C53.0976 40.81 53.0976 40.1768 52.7071 39.7863L46.3431 33.4223C45.9526 33.0318 45.3195 33.0318 44.9289 33.4223C44.5384 33.8129 44.5384 34.446 44.9289 34.8366L50.5858 40.4934L44.9289 46.1503C44.5384 46.5408 44.5384 47.174 44.9289 47.5645C45.3195 47.955 45.9526 47.955 46.3431 47.5645L52.7071 41.2005ZM27 41.4934L52 41.4934L52 39.4934L27 39.4934L27 41.4934Z"
@@ -1830,7 +1942,8 @@ get_header();
 			</div>
 		</div>
 		<div class="testimonial-carousel-section container-fluid px-0">
-			<img src="<?php echo esc_url(url: get_template_directory_uri() . '/assets/img/crousel.png'); ?>" alt="" class="w-100">
+			<img src="<?php echo esc_url(url: get_template_directory_uri() . '/assets/img/crousel.png'); ?>" alt=""
+				class="w-100">
 			<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
 				<div class="d-flex align-items-center">
 					<div class="carousel-inner">
@@ -1838,13 +1951,16 @@ get_header();
 						<div class="carousel-item active">
 							<div class="img-text-container">
 								<p>
-									"Thank you so much for your help. It's exactly what I've been looking for. You won't regret it. It
-									really saves me time and effort. GyanXP is exactly what our business has been lacking."
+									"Thank you so much for your help. It's exactly what I've been looking for. You won't
+									regret it. It
+									really saves me time and effort. GyanXP is exactly what our business has been
+									lacking."
 								</p>
 								<div class="d-flex align-items-center">
 									<div class=""></div>
 									<div class="testimonial-text-container">
-										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25" viewBox="0 0 137 25" fill="none">
+										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25"
+											viewBox="0 0 137 25" fill="none">
 											<path
 												d="M11.9875 0.580078L16.0742 6.94269L23.3883 8.86324L18.6 14.7161L19.0336 22.2657L11.9875 19.5203L4.94142 22.2657L5.37504 14.7161L0.58671 8.86324L7.90078 6.94269L11.9875 0.580078Z"
 												fill="#FBA333" />
@@ -1869,13 +1985,16 @@ get_header();
 						<div class="carousel-item active">
 							<div class="img-text-container">
 								<p>
-									"Thank you so much for your help. It's exactly what I've been looking for. You won't regret it. It
-									really saves me time and effort. GyanXP is exactly what our business has been lacking."
+									"Thank you so much for your help. It's exactly what I've been looking for. You won't
+									regret it. It
+									really saves me time and effort. GyanXP is exactly what our business has been
+									lacking."
 								</p>
 								<div class="d-flex align-items-center justify-content-between">
-									<div class="name fw-bold">Radhika Kali</div>
+									<div class="name fw-bold">Radhika Kali 1</div>
 									<div class="">
-										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25" viewBox="0 0 137 25" fill="none">
+										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25"
+											viewBox="0 0 137 25" fill="none">
 											<path
 												d="M11.9875 0.580078L16.0742 6.94269L23.3883 8.86324L18.6 14.7161L19.0336 22.2657L11.9875 19.5203L4.94142 22.2657L5.37504 14.7161L0.58671 8.86324L7.90078 6.94269L11.9875 0.580078Z"
 												fill="#FBA333" />
@@ -1900,13 +2019,16 @@ get_header();
 						<div class="carousel-item active">
 							<div class="img-text-container">
 								<p>
-									"Thank you so much for your help. It's exactly what I've been looking for. You won't regret it. It
-									really saves me time and effort. GyanXP is exactly what our business has been lacking."
+									"Thank you so much for your help. It's exactly what I've been looking for. You won't
+									regret it. It
+									really saves me time and effort. GyanXP is exactly what our business has been
+									lacking."
 								</p>
 								<div class="d-flex align-items-center justify-content-between">
-									<div class="name fw-bold">Radhika Kali</div>
+									<div class="name fw-bold">Radhika Kali 3</div>
 									<div class="">
-										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25" viewBox="0 0 137 25" fill="none">
+										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25"
+											viewBox="0 0 137 25" fill="none">
 											<path
 												d="M11.9875 0.580078L16.0742 6.94269L23.3883 8.86324L18.6 14.7161L19.0336 22.2657L11.9875 19.5203L4.94142 22.2657L5.37504 14.7161L0.58671 8.86324L7.90078 6.94269L11.9875 0.580078Z"
 												fill="#FBA333" />
@@ -1931,13 +2053,16 @@ get_header();
 						<div class="carousel-item active">
 							<div class="img-text-container">
 								<p>
-									"Thank you so much for your help. It's exactly what I've been looking for. You won't regret it. It
-									really saves me time and effort. GyanXP is exactly what our business has been lacking."
+									"Thank you so much for your help. It's exactly what I've been looking for. You won't
+									regret it. It
+									really saves me time and effort. GyanXP is exactly what our business has been
+									lacking."
 								</p>
 								<div class="d-flex align-items-center justify-content-between">
-									<div class="name fw-bold">Radhika Kali</div>
+									<div class="name fw-bold">Radhika Kali 3</div>
 									<div class="">
-										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25" viewBox="0 0 137 25" fill="none">
+										<svg xmlns="http://www.w3.org/2000/svg" width="137" height="25"
+											viewBox="0 0 137 25" fill="none">
 											<path
 												d="M11.9875 0.580078L16.0742 6.94269L23.3883 8.86324L18.6 14.7161L19.0336 22.2657L11.9875 19.5203L4.94142 22.2657L5.37504 14.7161L0.58671 8.86324L7.90078 6.94269L11.9875 0.580078Z"
 												fill="#FBA333" />
@@ -1964,13 +2089,13 @@ get_header();
 
 
 				<!-- Controls (Optional) -->
-				<button class="carousel-control-prev text-primary d-none" type="button" data-bs-target="#carouselExample"
-					data-bs-slide="prev">
+				<button class="carousel-control-prev text-primary d-none" type="button"
+					data-bs-target="#carouselExample" data-bs-slide="prev">
 					<span class="carousel-control-prev-icon" aria-hidden="true"></span>
 					<span class="visually-hidden">Previous</span>
 				</button>
-				<button class="carousel-control-next text-primary d-none" type="button" data-bs-target="#carouselExample"
-					data-bs-slide="next">
+				<button class="carousel-control-next text-primary d-none" type="button"
+					data-bs-target="#carouselExample" data-bs-slide="next">
 					<span class="carousel-control-next-icon" aria-hidden="true"></span>
 					<span class="visually-hidden">Next</span>
 				</button>
@@ -1989,17 +2114,19 @@ get_header();
 					class="app-store-py-[10px] app-store-px-12 app-store-w-full app-store-md:w-auto app-store-flex bg-secondary-100">
 					<div
 						class="app-store-w-full app-store-flex app-store-flex-col app-store-items-start  lg:gap-3 app-store-justify-center">
-						<span class="text-secondary-200">“Now you can access a wide range of study resources, practice exams, and
+						<span class="text-secondary-200">“Now you can access a wide range of study resources, practice
+							exams, and
 							real-time exam updates—all in one place!"</span>
-						<span class="app-store-text-3xl app-store-font-semibold app-store-text-black pt-3 pb-5">Download Our App</span>
+						<span class="app-store-text-3xl app-store-font-semibold app-store-text-black pt-3 pb-5">Download
+							Our App</span>
 						<div class="d-flex gap-3">
 							<a href="#" class="cursor-pointer">
 								<span class="cstm-store-btn">
-									<svg width="368" height="119" viewBox="0 0 368 119" fill="none" xmlns="http://www.w3.org/2000/svg"
-										xmlns:xlink="http://www.w3.org/1999/xlink">
+									<svg width="368" height="119" viewBox="0 0 368 119" fill="none"
+										xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 										<rect width="368" height="119" rx="12" fill="black" />
-										<rect x="1" y="1" width="366" height="117" rx="11" stroke="white" stroke-opacity="0.71"
-											stroke-width="2" />
+										<rect x="1" y="1" width="366" height="117" rx="11" stroke="white"
+											stroke-opacity="0.71" stroke-width="2" />
 										<rect x="30" y="20" width="79" height="79" fill="url(#pattern0_167_21)" />
 										<path
 											d="M152.216 44.5H150.176L148.496 40.108H141.32L139.64 44.5H137.624L143.792 28.66H146.072L152.216 44.5ZM142.016 38.308H147.8L144.896 30.508L142.016 38.308ZM162.703 32.5H164.719L159.727 44.5H157.807L152.815 32.5H154.999L158.791 42.556L162.703 32.5ZM174.411 36.748C174.411 35.852 174.171 35.164 173.691 34.684C173.211 34.188 172.531 33.94 171.651 33.94C170.819 33.94 170.115 34.124 169.539 34.492C168.963 34.844 168.539 35.42 168.267 36.22L166.707 35.26C167.027 34.364 167.619 33.644 168.483 33.1C169.347 32.54 170.419 32.26 171.699 32.26C172.563 32.26 173.347 32.412 174.051 32.716C174.755 33.004 175.307 33.452 175.707 34.06C176.123 34.652 176.331 35.42 176.331 36.364V42.172C176.331 42.748 176.635 43.036 177.243 43.036C177.547 43.036 177.843 42.996 178.131 42.916L178.035 44.428C177.715 44.588 177.299 44.668 176.787 44.668C176.323 44.668 175.907 44.58 175.539 44.404C175.171 44.228 174.883 43.964 174.675 43.612C174.467 43.244 174.363 42.788 174.363 42.244V42.004L174.843 42.076C174.651 42.7 174.323 43.212 173.859 43.612C173.395 43.996 172.875 44.284 172.299 44.476C171.723 44.652 171.155 44.74 170.595 44.74C169.891 44.74 169.235 44.62 168.627 44.38C168.019 44.14 167.531 43.78 167.163 43.3C166.811 42.804 166.635 42.196 166.635 41.476C166.635 40.58 166.931 39.844 167.523 39.268C168.131 38.676 168.971 38.276 170.043 38.068L174.795 37.132V38.716L170.931 39.508C170.147 39.668 169.563 39.892 169.179 40.18C168.795 40.468 168.603 40.868 168.603 41.38C168.603 41.876 168.795 42.284 169.179 42.604C169.579 42.908 170.139 43.06 170.859 43.06C171.323 43.06 171.763 43.004 172.179 42.892C172.611 42.764 172.995 42.58 173.331 42.34C173.667 42.084 173.931 41.772 174.123 41.404C174.315 41.02 174.411 40.572 174.411 40.06V36.748ZM182.437 30.196C182.005 30.196 181.653 30.068 181.381 29.812C181.125 29.54 180.997 29.188 180.997 28.756C180.997 28.324 181.125 27.98 181.381 27.724C181.653 27.452 182.005 27.316 182.437 27.316C182.869 27.316 183.213 27.452 183.469 27.724C183.741 27.98 183.877 28.324 183.877 28.756C183.877 29.188 183.741 29.54 183.469 29.812C183.213 30.068 182.869 30.196 182.437 30.196ZM183.397 32.5V44.5H181.477V32.5H183.397ZM190.156 26.98V41.452C190.156 42.06 190.268 42.484 190.492 42.724C190.716 42.948 191.076 43.06 191.572 43.06C191.892 43.06 192.156 43.036 192.364 42.988C192.572 42.94 192.852 42.852 193.204 42.724L192.892 44.404C192.636 44.516 192.356 44.596 192.052 44.644C191.748 44.708 191.436 44.74 191.116 44.74C190.14 44.74 189.412 44.476 188.932 43.948C188.468 43.42 188.236 42.612 188.236 41.524V26.98H190.156ZM203.156 36.748C203.156 35.852 202.916 35.164 202.436 34.684C201.956 34.188 201.276 33.94 200.396 33.94C199.564 33.94 198.86 34.124 198.284 34.492C197.708 34.844 197.284 35.42 197.012 36.22L195.452 35.26C195.772 34.364 196.364 33.644 197.228 33.1C198.092 32.54 199.164 32.26 200.444 32.26C201.308 32.26 202.092 32.412 202.796 32.716C203.5 33.004 204.052 33.452 204.452 34.06C204.868 34.652 205.076 35.42 205.076 36.364V42.172C205.076 42.748 205.38 43.036 205.988 43.036C206.292 43.036 206.588 42.996 206.876 42.916L206.78 44.428C206.46 44.588 206.044 44.668 205.532 44.668C205.068 44.668 204.652 44.58 204.284 44.404C203.916 44.228 203.628 43.964 203.42 43.612C203.212 43.244 203.108 42.788 203.108 42.244V42.004L203.588 42.076C203.396 42.7 203.068 43.212 202.604 43.612C202.14 43.996 201.62 44.284 201.044 44.476C200.468 44.652 199.9 44.74 199.34 44.74C198.636 44.74 197.98 44.62 197.372 44.38C196.764 44.14 196.276 43.78 195.908 43.3C195.556 42.804 195.38 42.196 195.38 41.476C195.38 40.58 195.676 39.844 196.268 39.268C196.876 38.676 197.716 38.276 198.788 38.068L203.54 37.132V38.716L199.676 39.508C198.892 39.668 198.308 39.892 197.924 40.18C197.54 40.468 197.348 40.868 197.348 41.38C197.348 41.876 197.54 42.284 197.924 42.604C198.324 42.908 198.884 43.06 199.604 43.06C200.068 43.06 200.508 43.004 200.924 42.892C201.356 42.764 201.74 42.58 202.076 42.34C202.412 42.084 202.676 41.772 202.868 41.404C203.06 41.02 203.156 40.572 203.156 40.06V36.748ZM216.101 44.74C215.429 44.74 214.805 44.62 214.229 44.38C213.653 44.14 213.157 43.804 212.741 43.372C212.325 42.94 212.013 42.452 211.805 41.908L212.069 41.572L211.901 44.5H210.221V26.98H212.141V35.212L211.901 34.852C212.221 34.1 212.757 33.484 213.509 33.004C214.277 32.508 215.149 32.26 216.125 32.26C217.117 32.26 218.029 32.508 218.861 33.004C219.693 33.5 220.357 34.212 220.853 35.14C221.349 36.068 221.597 37.188 221.597 38.5C221.597 39.796 221.341 40.916 220.829 41.86C220.333 42.788 219.669 43.5 218.837 43.996C218.005 44.492 217.093 44.74 216.101 44.74ZM215.909 43.06C217.093 43.06 218.013 42.644 218.669 41.812C219.341 40.98 219.677 39.876 219.677 38.5C219.677 37.124 219.349 36.02 218.693 35.188C218.037 34.356 217.117 33.94 215.933 33.94C215.181 33.94 214.517 34.132 213.941 34.516C213.381 34.9 212.941 35.436 212.621 36.124C212.301 36.812 212.141 37.62 212.141 38.548C212.141 39.46 212.293 40.26 212.597 40.948C212.917 41.62 213.357 42.14 213.917 42.508C214.493 42.876 215.157 43.06 215.909 43.06ZM227.572 26.98V41.452C227.572 42.06 227.684 42.484 227.908 42.724C228.132 42.948 228.492 43.06 228.988 43.06C229.308 43.06 229.572 43.036 229.78 42.988C229.988 42.94 230.268 42.852 230.62 42.724L230.308 44.404C230.052 44.516 229.772 44.596 229.468 44.644C229.164 44.708 228.852 44.74 228.532 44.74C227.556 44.74 226.828 44.476 226.348 43.948C225.884 43.42 225.652 42.612 225.652 41.524V26.98H227.572ZM238.58 44.74C237.444 44.74 236.428 44.492 235.532 43.996C234.652 43.5 233.964 42.788 233.468 41.86C232.972 40.916 232.724 39.796 232.724 38.5C232.724 37.204 232.972 36.092 233.468 35.164C233.964 34.22 234.644 33.5 235.508 33.004C236.372 32.508 237.356 32.26 238.46 32.26C239.58 32.26 240.532 32.5 241.316 32.98C242.116 33.46 242.724 34.116 243.14 34.948C243.556 35.764 243.764 36.684 243.764 37.708C243.764 37.98 243.756 38.228 243.74 38.452C243.724 38.676 243.7 38.876 243.668 39.052H233.972V37.348H242.828L241.844 37.54C241.844 36.388 241.524 35.5 240.884 34.876C240.26 34.252 239.436 33.94 238.412 33.94C237.628 33.94 236.948 34.124 236.372 34.492C235.812 34.844 235.372 35.364 235.052 36.052C234.748 36.724 234.596 37.54 234.596 38.5C234.596 39.444 234.756 40.26 235.076 40.948C235.396 41.636 235.844 42.164 236.42 42.532C237.012 42.884 237.716 43.06 238.532 43.06C239.412 43.06 240.124 42.892 240.668 42.556C241.228 42.22 241.676 41.764 242.012 41.188L243.524 42.076C243.22 42.62 242.828 43.092 242.348 43.492C241.884 43.892 241.332 44.204 240.692 44.428C240.068 44.636 239.364 44.74 238.58 44.74ZM261.523 32.26C262.659 32.26 263.659 32.508 264.523 33.004C265.403 33.5 266.091 34.22 266.587 35.164C267.083 36.092 267.331 37.204 267.331 38.5C267.331 39.796 267.083 40.916 266.587 41.86C266.091 42.788 265.403 43.5 264.523 43.996C263.659 44.492 262.659 44.74 261.523 44.74C260.403 44.74 259.403 44.492 258.523 43.996C257.643 43.5 256.955 42.788 256.459 41.86C255.963 40.916 255.715 39.796 255.715 38.5C255.715 37.204 255.963 36.092 256.459 35.164C256.955 34.22 257.643 33.5 258.523 33.004C259.403 32.508 260.403 32.26 261.523 32.26ZM261.523 33.916C260.707 33.916 260.011 34.1 259.435 34.468C258.859 34.836 258.411 35.364 258.091 36.052C257.787 36.724 257.635 37.54 257.635 38.5C257.635 39.444 257.787 40.26 258.091 40.948C258.411 41.636 258.859 42.164 259.435 42.532C260.011 42.9 260.707 43.084 261.523 43.084C262.339 43.084 263.035 42.9 263.611 42.532C264.187 42.164 264.627 41.636 264.931 40.948C265.251 40.26 265.411 39.444 265.411 38.5C265.411 37.54 265.251 36.724 264.931 36.052C264.627 35.364 264.187 34.836 263.611 34.468C263.035 34.1 262.339 33.916 261.523 33.916ZM271.426 44.5V32.5H273.106L273.274 35.188L272.962 34.924C273.218 34.284 273.562 33.772 273.994 33.388C274.426 32.988 274.922 32.7 275.482 32.524C276.058 32.348 276.65 32.26 277.258 32.26C278.122 32.26 278.906 32.428 279.61 32.764C280.314 33.084 280.874 33.58 281.29 34.252C281.722 34.924 281.938 35.78 281.938 36.82V44.5H280.018V37.492C280.018 36.164 279.73 35.244 279.154 34.732C278.594 34.204 277.898 33.94 277.066 33.94C276.49 33.94 275.914 34.076 275.338 34.348C274.762 34.62 274.282 35.06 273.898 35.668C273.53 36.276 273.346 37.092 273.346 38.116V44.5H271.426ZM297.788 29.092V41.188C297.788 41.78 297.956 42.22 298.292 42.508C298.628 42.796 299.06 42.94 299.588 42.94C300.052 42.94 300.452 42.86 300.788 42.7C301.124 42.54 301.428 42.324 301.7 42.052L302.372 43.66C302.004 43.996 301.564 44.26 301.052 44.452C300.556 44.644 299.98 44.74 299.324 44.74C298.716 44.74 298.148 44.636 297.62 44.428C297.092 44.204 296.668 43.86 296.348 43.396C296.044 42.916 295.884 42.292 295.868 41.524V29.62L297.788 29.092ZM302.156 32.5V34.156H293.468V32.5H302.156ZM305.491 44.5V26.98H307.411V34.3C307.827 33.58 308.379 33.06 309.067 32.74C309.755 32.42 310.507 32.26 311.323 32.26C312.187 32.26 312.971 32.428 313.675 32.764C314.379 33.084 314.939 33.58 315.355 34.252C315.787 34.924 316.003 35.78 316.003 36.82V44.5H314.083V37.492C314.083 36.164 313.795 35.244 313.219 34.732C312.659 34.204 311.963 33.94 311.131 33.94C310.555 33.94 309.979 34.076 309.403 34.348C308.827 34.62 308.347 35.068 307.963 35.692C307.595 36.3 307.411 37.116 307.411 38.14V44.5H305.491ZM325.846 44.74C324.71 44.74 323.694 44.492 322.798 43.996C321.918 43.5 321.23 42.788 320.734 41.86C320.238 40.916 319.99 39.796 319.99 38.5C319.99 37.204 320.238 36.092 320.734 35.164C321.23 34.22 321.91 33.5 322.774 33.004C323.638 32.508 324.622 32.26 325.726 32.26C326.846 32.26 327.798 32.5 328.582 32.98C329.382 33.46 329.99 34.116 330.406 34.948C330.822 35.764 331.03 36.684 331.03 37.708C331.03 37.98 331.022 38.228 331.006 38.452C330.99 38.676 330.966 38.876 330.934 39.052H321.238V37.348H330.094L329.11 37.54C329.11 36.388 328.79 35.5 328.15 34.876C327.526 34.252 326.702 33.94 325.678 33.94C324.894 33.94 324.214 34.124 323.638 34.492C323.078 34.844 322.638 35.364 322.318 36.052C322.014 36.724 321.862 37.54 321.862 38.5C321.862 39.444 322.022 40.26 322.342 40.948C322.662 41.636 323.11 42.164 323.686 42.532C324.278 42.884 324.982 43.06 325.798 43.06C326.678 43.06 327.39 42.892 327.934 42.556C328.494 42.22 328.942 41.764 329.278 41.188L330.79 42.076C330.486 42.62 330.094 43.092 329.614 43.492C329.15 43.892 328.598 44.204 327.958 44.428C327.334 44.636 326.63 44.74 325.846 44.74Z"
@@ -2008,7 +2135,8 @@ get_header();
 											d="M159.61 85.5H155.655L153.45 79.445H143.755L141.55 85.5H137.7L146.415 62.4H150.895L159.61 85.5ZM144.805 76.4H152.4L148.62 65.62L144.805 76.4ZM163.881 92.85V68H167.206L167.486 72.9L166.996 72.305C167.276 71.395 167.708 70.59 168.291 69.89C168.875 69.19 169.598 68.6417 170.461 68.245C171.348 67.8483 172.316 67.65 173.366 67.65C174.79 67.65 176.085 68.0117 177.251 68.735C178.418 69.4583 179.34 70.4967 180.016 71.85C180.693 73.18 181.031 74.8017 181.031 76.715C181.031 78.6283 180.681 80.2733 179.981 81.65C179.305 83.0033 178.371 84.0417 177.181 84.765C176.015 85.4883 174.708 85.85 173.261 85.85C171.768 85.85 170.496 85.465 169.446 84.695C168.396 83.9017 167.65 82.8983 167.206 81.685L167.626 81.09V92.85H163.881ZM172.456 82.805C173.973 82.805 175.151 82.2683 175.991 81.195C176.855 80.1217 177.286 78.64 177.286 76.75C177.286 74.86 176.866 73.3783 176.026 72.305C175.186 71.2083 174.02 70.66 172.526 70.66C171.546 70.66 170.683 70.9167 169.936 71.43C169.213 71.92 168.641 72.62 168.221 73.53C167.825 74.4167 167.626 75.49 167.626 76.75C167.626 77.9867 167.825 79.06 168.221 79.97C168.618 80.88 169.178 81.58 169.901 82.07C170.625 82.56 171.476 82.805 172.456 82.805ZM186.525 92.85V68H189.85L190.13 72.9L189.64 72.305C189.92 71.395 190.351 70.59 190.935 69.89C191.518 69.19 192.241 68.6417 193.105 68.245C193.991 67.8483 194.96 67.65 196.01 67.65C197.433 67.65 198.728 68.0117 199.895 68.735C201.061 69.4583 201.983 70.4967 202.66 71.85C203.336 73.18 203.675 74.8017 203.675 76.715C203.675 78.6283 203.325 80.2733 202.625 81.65C201.948 83.0033 201.015 84.0417 199.825 84.765C198.658 85.4883 197.351 85.85 195.905 85.85C194.411 85.85 193.14 85.465 192.09 84.695C191.04 83.9017 190.293 82.8983 189.85 81.685L190.27 81.09V92.85H186.525ZM195.1 82.805C196.616 82.805 197.795 82.2683 198.635 81.195C199.498 80.1217 199.93 78.64 199.93 76.75C199.93 74.86 199.51 73.3783 198.67 72.305C197.83 71.2083 196.663 70.66 195.17 70.66C194.19 70.66 193.326 70.9167 192.58 71.43C191.856 71.92 191.285 72.62 190.865 73.53C190.468 74.4167 190.27 75.49 190.27 76.75C190.27 77.9867 190.468 79.06 190.865 79.97C191.261 80.88 191.821 81.58 192.545 82.07C193.268 82.56 194.12 82.805 195.1 82.805ZM229.65 62.05C231.727 62.05 233.523 62.4467 235.04 63.24C236.557 64.01 237.84 65.1533 238.89 66.67L236.37 69.085C235.483 67.7317 234.48 66.7633 233.36 66.18C232.263 65.5733 230.957 65.27 229.44 65.27C228.32 65.27 227.398 65.4217 226.675 65.725C225.952 66.0283 225.415 66.4367 225.065 66.95C224.738 67.44 224.575 68 224.575 68.63C224.575 69.3533 224.82 69.9833 225.31 70.52C225.823 71.0567 226.768 71.4767 228.145 71.78L232.835 72.83C235.075 73.32 236.662 74.0667 237.595 75.07C238.528 76.0733 238.995 77.345 238.995 78.885C238.995 80.3083 238.61 81.545 237.84 82.595C237.07 83.645 235.997 84.45 234.62 85.01C233.267 85.57 231.668 85.85 229.825 85.85C228.192 85.85 226.722 85.64 225.415 85.22C224.108 84.8 222.965 84.2283 221.985 83.505C221.005 82.7817 220.2 81.9533 219.57 81.02L222.16 78.43C222.65 79.2467 223.268 79.9817 224.015 80.635C224.762 81.265 225.625 81.755 226.605 82.105C227.608 82.455 228.717 82.63 229.93 82.63C231.003 82.63 231.925 82.5017 232.695 82.245C233.488 81.9883 234.083 81.615 234.48 81.125C234.9 80.6117 235.11 80.005 235.11 79.305C235.11 78.6283 234.877 78.0333 234.41 77.52C233.967 77.0067 233.127 76.61 231.89 76.33L226.815 75.175C225.415 74.8717 224.26 74.44 223.35 73.88C222.44 73.32 221.763 72.6433 221.32 71.85C220.877 71.0333 220.655 70.1233 220.655 69.12C220.655 67.8133 221.005 66.635 221.705 65.585C222.428 64.5117 223.467 63.66 224.82 63.03C226.173 62.3767 227.783 62.05 229.65 62.05ZM249.516 62.855V80.25C249.516 81.1133 249.738 81.7433 250.181 82.14C250.648 82.5367 251.266 82.735 252.036 82.735C252.666 82.735 253.214 82.6417 253.681 82.455C254.148 82.245 254.579 81.965 254.976 81.615L255.816 84.345C255.279 84.8117 254.614 85.185 253.821 85.465C253.051 85.7217 252.188 85.85 251.231 85.85C250.228 85.85 249.306 85.6867 248.466 85.36C247.626 85.0333 246.973 84.5083 246.506 83.785C246.039 83.0383 245.794 82.07 245.771 80.88V63.905L249.516 62.855ZM255.536 68V70.94H242.411V68H255.536ZM267.535 67.65C269.238 67.65 270.743 68.0117 272.05 68.735C273.357 69.4583 274.372 70.5083 275.095 71.885C275.842 73.2383 276.215 74.86 276.215 76.75C276.215 78.64 275.842 80.2733 275.095 81.65C274.372 83.0033 273.357 84.0417 272.05 84.765C270.743 85.4883 269.238 85.85 267.535 85.85C265.832 85.85 264.327 85.4883 263.02 84.765C261.713 84.0417 260.687 83.0033 259.94 81.65C259.193 80.2733 258.82 78.64 258.82 76.75C258.82 74.86 259.193 73.2383 259.94 71.885C260.687 70.5083 261.713 69.4583 263.02 68.735C264.327 68.0117 265.832 67.65 267.535 67.65ZM267.535 70.59C266.485 70.59 265.587 70.835 264.84 71.325C264.117 71.7917 263.557 72.48 263.16 73.39C262.763 74.3 262.565 75.42 262.565 76.75C262.565 78.0567 262.763 79.1767 263.16 80.11C263.557 81.02 264.117 81.72 264.84 82.21C265.587 82.6767 266.485 82.91 267.535 82.91C268.585 82.91 269.472 82.6767 270.195 82.21C270.918 81.72 271.478 81.02 271.875 80.11C272.272 79.1767 272.47 78.0567 272.47 76.75C272.47 75.42 272.272 74.3 271.875 73.39C271.478 72.48 270.918 71.7917 270.195 71.325C269.472 70.835 268.585 70.59 267.535 70.59ZM281.626 85.5V68H284.811L285.161 71.15C285.628 70.0067 286.316 69.1433 287.226 68.56C288.16 67.9533 289.303 67.65 290.656 67.65C291.006 67.65 291.356 67.685 291.706 67.755C292.056 67.8017 292.348 67.8833 292.581 68L292.056 71.29C291.8 71.1967 291.508 71.1267 291.181 71.08C290.878 71.01 290.458 70.975 289.921 70.975C289.198 70.975 288.486 71.1733 287.786 71.57C287.086 71.9433 286.503 72.515 286.036 73.285C285.593 74.055 285.371 75.035 285.371 76.225V85.5H281.626ZM304.074 85.85C302.324 85.85 300.784 85.4883 299.454 84.765C298.124 84.0417 297.086 83.0033 296.339 81.65C295.616 80.2733 295.254 78.64 295.254 76.75C295.254 74.86 295.616 73.2383 296.339 71.885C297.086 70.5083 298.112 69.4583 299.419 68.735C300.726 68.0117 302.207 67.65 303.864 67.65C305.567 67.65 307.014 68 308.204 68.7C309.394 69.4 310.304 70.3567 310.934 71.57C311.564 72.7833 311.879 74.16 311.879 75.7C311.879 76.12 311.867 76.5167 311.844 76.89C311.821 77.2633 311.786 77.59 311.739 77.87H297.669V75H310.094L308.239 75.56C308.239 73.9733 307.842 72.76 307.049 71.92C306.256 71.0567 305.171 70.625 303.794 70.625C302.791 70.625 301.916 70.8583 301.169 71.325C300.422 71.7917 299.851 72.4917 299.454 73.425C299.057 74.335 298.859 75.455 298.859 76.785C298.859 78.0917 299.069 79.2 299.489 80.11C299.909 81.02 300.504 81.7083 301.274 82.175C302.044 82.6417 302.954 82.875 304.004 82.875C305.171 82.875 306.116 82.6533 306.839 82.21C307.562 81.7667 308.134 81.1483 308.554 80.355L311.529 81.755C311.109 82.595 310.537 83.33 309.814 83.96C309.114 84.5667 308.274 85.0333 307.294 85.36C306.314 85.6867 305.241 85.85 304.074 85.85Z"
 											fill="white" />
 										<defs>
-											<pattern id="pattern0_167_21" patternContentUnits="objectBoundingBox" width="1" height="1">
+											<pattern id="pattern0_167_21" patternContentUnits="objectBoundingBox"
+												width="1" height="1">
 												<use xlink:href="#image0_167_21" transform="scale(0.0031348)" />
 											</pattern>
 											<image id="image0_167_21" width="319" height="319"
@@ -2020,11 +2148,11 @@ get_header();
 							<a href="#" class="cursor-pointer">
 								<span class="cstm-store-btn">
 
-									<svg width="368" height="119" viewBox="0 0 368 119" fill="none" xmlns="http://www.w3.org/2000/svg"
-										xmlns:xlink="http://www.w3.org/1999/xlink">
+									<svg width="368" height="119" viewBox="0 0 368 119" fill="none"
+										xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 										<rect width="368" height="119" rx="12" fill="black" />
-										<rect x="1" y="1" width="366" height="117" rx="11" stroke="white" stroke-opacity="0.71"
-											stroke-width="2" />
+										<rect x="1" y="1" width="366" height="117" rx="11" stroke="white"
+											stroke-opacity="0.71" stroke-width="2" />
 										<rect x="30" y="20" width="79" height="79" fill="url(#pattern0_167_20)" />
 										<path
 											d="M147.192 26.988C149.376 26.988 151.196 27.5253 152.652 28.6C154.108 29.6747 155.07 31.1393 155.538 32.994H152.418C152.019 32.006 151.361 31.2173 150.442 30.628C149.541 30.0387 148.466 29.744 147.218 29.744C146.074 29.744 145.043 30.0127 144.124 30.55C143.223 31.0873 142.512 31.85 141.992 32.838C141.489 33.826 141.238 34.9873 141.238 36.322C141.238 37.726 141.498 38.9307 142.018 39.936C142.538 40.9413 143.266 41.7127 144.202 42.25C145.155 42.77 146.256 43.03 147.504 43.03C149.029 43.03 150.338 42.562 151.43 41.626C152.522 40.6727 153.181 39.3727 153.406 37.726H146.672V35.542H155.902V38.376C155.694 39.728 155.209 40.9587 154.446 42.068C153.701 43.16 152.704 44.0353 151.456 44.694C150.225 45.3527 148.813 45.682 147.218 45.682C145.433 45.682 143.855 45.2833 142.486 44.486C141.117 43.6887 140.059 42.588 139.314 41.184C138.569 39.7627 138.196 38.142 138.196 36.322C138.196 34.502 138.569 32.89 139.314 31.486C140.059 30.0647 141.108 28.964 142.46 28.184C143.829 27.3867 145.407 26.988 147.192 26.988ZM162.387 29.536V35.1H169.147V37.388H162.387V43.082H169.927V45.5H159.423V27.144H169.927V29.536H162.387ZM185.128 27.144V29.536H180.006V45.5H177.016V29.536H171.92V27.144H185.128ZM197.438 27.144V45.5H194.474V27.144H197.438ZM213.348 27.144V29.536H208.226V45.5H205.236V29.536H200.14V27.144H213.348ZM231.196 26.91C232.894 26.91 234.428 27.3087 235.798 28.106C237.184 28.9033 238.268 30.0213 239.048 31.46C239.845 32.8813 240.244 34.4933 240.244 36.296C240.244 38.0987 239.845 39.7193 239.048 41.158C238.268 42.5793 237.184 43.6973 235.798 44.512C234.428 45.3093 232.894 45.708 231.196 45.708C229.48 45.708 227.928 45.3093 226.542 44.512C225.172 43.6973 224.089 42.5793 223.292 41.158C222.494 39.7193 222.096 38.0987 222.096 36.296C222.096 34.4933 222.494 32.8813 223.292 31.46C224.089 30.0213 225.172 28.9033 226.542 28.106C227.928 27.3087 229.48 26.91 231.196 26.91ZM231.196 29.666C230.017 29.666 228.968 29.9347 228.05 30.472C227.131 31.0093 226.412 31.7807 225.892 32.786C225.389 33.7913 225.138 34.9613 225.138 36.296C225.138 37.6307 225.389 38.8007 225.892 39.806C226.412 40.8113 227.131 41.5827 228.05 42.12C228.968 42.6573 230.017 42.926 231.196 42.926C232.357 42.926 233.388 42.6573 234.29 42.12C235.208 41.5827 235.919 40.8113 236.422 39.806C236.942 38.8007 237.202 37.6307 237.202 36.296C237.202 34.9613 236.942 33.7913 236.422 32.786C235.919 31.7807 235.208 31.0093 234.29 30.472C233.388 29.9347 232.357 29.666 231.196 29.666ZM258.601 45.5H255.637L246.719 31.954V45.5H243.755V27.17H246.719L255.637 40.768V27.17H258.601V45.5Z"
@@ -2033,7 +2161,8 @@ get_header();
 											d="M153.731 75.6826H163.643C163.643 75.8535 163.649 76.0928 163.66 76.4004C163.694 77.2093 163.711 77.7562 163.711 78.041C163.711 81.5615 162.703 84.2959 160.687 86.2441C158.67 88.1924 155.827 89.1665 152.159 89.1665C150.108 89.1665 148.279 88.8646 146.673 88.2607C145.066 87.6569 143.659 86.7454 142.452 85.5264C141.267 84.3187 140.355 82.9002 139.717 81.271C139.091 79.6418 138.777 77.8986 138.777 76.0415C138.777 74.1502 139.096 72.4071 139.734 70.812C140.384 69.217 141.341 67.8099 142.605 66.5908C143.825 65.3945 145.254 64.4831 146.895 63.8564C148.536 63.2298 150.29 62.9165 152.159 62.9165C154.13 62.9165 155.89 63.2754 157.439 63.9932C159 64.7109 160.39 65.8104 161.609 67.2915L158.636 69.5303C157.793 68.5505 156.841 67.8213 155.782 67.3428C154.722 66.8643 153.537 66.625 152.227 66.625C149.515 66.625 147.299 67.4966 145.579 69.2397C143.87 70.9715 143.016 73.2274 143.016 76.0073C143.016 78.8328 143.87 81.1286 145.579 82.8945C147.299 84.6491 149.527 85.5264 152.261 85.5264C154.585 85.5264 156.414 84.9852 157.747 83.9028C159.08 82.8205 159.747 81.3451 159.747 79.4766V79.1177H153.731V75.6826ZM181.125 80.4507C181.125 78.9468 180.641 77.6764 179.673 76.6396C178.704 75.5915 177.519 75.0674 176.118 75.0674C174.728 75.0674 173.543 75.5915 172.563 76.6396C171.595 77.6764 171.111 78.9468 171.111 80.4507C171.111 81.9546 171.595 83.2306 172.563 84.2788C173.543 85.3156 174.728 85.834 176.118 85.834C177.508 85.834 178.687 85.3156 179.656 84.2788C180.635 83.2306 181.125 81.9546 181.125 80.4507ZM167.197 80.4165C167.197 79.2316 167.419 78.1151 167.864 77.0669C168.319 76.0073 168.969 75.0674 169.812 74.2471C170.644 73.4382 171.601 72.8172 172.683 72.3843C173.765 71.9513 174.899 71.7349 176.084 71.7349C177.303 71.7349 178.448 71.9513 179.519 72.3843C180.601 72.8172 181.57 73.4552 182.424 74.2983C183.279 75.13 183.928 76.07 184.372 77.1182C184.817 78.1663 185.039 79.2658 185.039 80.4165C185.039 81.6128 184.817 82.735 184.372 83.7832C183.939 84.8314 183.301 85.7599 182.458 86.5688C181.57 87.4233 180.584 88.0671 179.502 88.5C178.419 88.9443 177.28 89.1665 176.084 89.1665C174.91 89.1665 173.782 88.9443 172.7 88.5C171.618 88.0671 170.655 87.4347 169.812 86.603C168.957 85.7599 168.308 84.8143 167.864 83.7661C167.419 82.7179 167.197 81.6014 167.197 80.4165ZM202.401 80.4507C202.401 78.9468 201.917 77.6764 200.949 76.6396C199.98 75.5915 198.796 75.0674 197.394 75.0674C196.004 75.0674 194.819 75.5915 193.839 76.6396C192.871 77.6764 192.387 78.9468 192.387 80.4507C192.387 81.9546 192.871 83.2306 193.839 84.2788C194.819 85.3156 196.004 85.834 197.394 85.834C198.784 85.834 199.963 85.3156 200.932 84.2788C201.912 83.2306 202.401 81.9546 202.401 80.4507ZM188.473 80.4165C188.473 79.2316 188.695 78.1151 189.14 77.0669C189.595 76.0073 190.245 75.0674 191.088 74.2471C191.92 73.4382 192.877 72.8172 193.959 72.3843C195.041 71.9513 196.175 71.7349 197.36 71.7349C198.579 71.7349 199.724 71.9513 200.795 72.3843C201.877 72.8172 202.846 73.4552 203.7 74.2983C204.555 75.13 205.204 76.07 205.649 77.1182C206.093 78.1663 206.315 79.2658 206.315 80.4165C206.315 81.6128 206.093 82.735 205.649 83.7832C205.216 84.8314 204.578 85.7599 203.734 86.5688C202.846 87.4233 201.86 88.0671 200.778 88.5C199.696 88.9443 198.556 89.1665 197.36 89.1665C196.186 89.1665 195.059 88.9443 193.976 88.5C192.894 88.0671 191.931 87.4347 191.088 86.603C190.233 85.7599 189.584 84.8143 189.14 83.7661C188.695 82.7179 188.473 81.6014 188.473 80.4165ZM222.584 80.3481C222.584 78.6733 222.191 77.3688 221.405 76.4346C220.63 75.5003 219.542 75.0332 218.141 75.0332C216.739 75.0332 215.634 75.5174 214.825 76.4858C214.028 77.4429 213.629 78.7759 213.629 80.4849C213.629 82.2052 214.016 83.5326 214.791 84.4668C215.566 85.401 216.659 85.8682 218.072 85.8682C219.405 85.8682 220.488 85.3612 221.319 84.3472C222.162 83.3332 222.584 82.0002 222.584 80.3481ZM226.19 87.4917C226.19 90.659 225.558 92.8864 224.293 94.1738C223.028 95.4727 220.898 96.1221 217.901 96.1221C215.668 96.1221 213.885 95.6493 212.552 94.7036C211.219 93.7694 210.541 92.5218 210.518 90.9609L214.5 90.9438C214.557 91.6388 214.882 92.1686 215.475 92.5332C216.067 92.8978 216.899 93.0801 217.97 93.0801C219.553 93.0801 220.693 92.7326 221.388 92.0376C222.083 91.3426 222.436 90.1805 222.447 88.5513L222.481 86.3979C221.821 87.3322 221.046 88.0272 220.157 88.4829C219.28 88.9386 218.272 89.1665 217.132 89.1665C214.842 89.1665 213.036 88.3861 211.715 86.8252C210.405 85.2529 209.749 83.1053 209.749 80.3823C209.749 77.7961 210.422 75.7111 211.766 74.1274C213.11 72.5324 214.865 71.7349 217.03 71.7349C218.351 71.7349 219.479 72.014 220.413 72.5723C221.359 73.1191 222.048 73.911 222.481 74.9478V72.2988H226.19V87.4917ZM232.188 88.5V62.0107H235.896V88.5H232.188ZM257.514 80.9463H244.56C244.651 82.4616 245.101 83.6465 245.91 84.501C246.719 85.3441 247.796 85.7656 249.14 85.7656C250.336 85.7656 251.333 85.515 252.131 85.0137C252.928 84.5124 253.623 83.7035 254.216 82.5869L257.343 84.3301C256.432 85.9593 255.304 87.1727 253.959 87.9702C252.615 88.7677 251.037 89.1665 249.226 89.1665C246.628 89.1665 244.56 88.3747 243.022 86.791C241.484 85.2074 240.715 83.0939 240.715 80.4507C240.715 77.91 241.507 75.825 243.09 74.1958C244.685 72.5552 246.73 71.7349 249.226 71.7349C251.835 71.7349 253.868 72.4811 255.327 73.9736C256.785 75.4661 257.514 77.5568 257.514 80.2456V80.9463ZM253.669 78.4512C253.521 77.2891 253.076 76.4061 252.336 75.8022C251.595 75.187 250.581 74.8794 249.294 74.8794C248.075 74.8794 247.095 75.1756 246.354 75.7681C245.614 76.3605 245.096 77.2549 244.799 78.4512H253.669ZM277.73 73.9395H278.773C281.028 73.9395 282.532 73.6945 283.284 73.2046C284.036 72.7147 284.412 71.8488 284.412 70.6069C284.412 69.2739 284.008 68.334 283.199 67.7871C282.401 67.2402 280.926 66.9668 278.773 66.9668H277.73V73.9395ZM277.474 77.272V88.5H273.663V63.4805H279.815C281.638 63.4805 282.977 63.583 283.831 63.7881C284.697 63.9818 285.449 64.3065 286.087 64.7622C286.873 65.3433 287.488 66.1294 287.933 67.1206C288.377 68.1004 288.599 69.1828 288.599 70.3677C288.599 71.5526 288.377 72.6463 287.933 73.6489C287.488 74.6515 286.873 75.4377 286.087 76.0073C285.449 76.4631 284.697 76.7878 283.831 76.9814C282.977 77.1751 281.638 77.272 279.815 77.272H279.012H277.474ZM292.854 88.5V62.0107H296.562V88.5H292.854ZM317.821 88.5H314.113V86.3979C313.452 87.3322 312.677 88.0272 311.789 88.4829C310.911 88.9386 309.903 89.1665 308.764 89.1665C306.474 89.1665 304.668 88.3861 303.346 86.8252C302.036 85.2529 301.381 83.1053 301.381 80.3823C301.381 77.7961 302.053 75.7111 303.398 74.1274C304.742 72.5324 306.497 71.7349 308.661 71.7349C309.983 71.7349 311.111 72.014 312.045 72.5723C312.991 73.1191 313.68 73.911 314.113 74.9478V72.2988H317.821V88.5ZM314.216 80.3481C314.216 78.6733 313.822 77.3688 313.036 76.4346C312.262 75.5003 311.174 75.0332 309.772 75.0332C308.371 75.0332 307.266 75.5174 306.457 76.4858C305.659 77.4429 305.26 78.7759 305.26 80.4849C305.26 82.2052 305.648 83.5326 306.423 84.4668C307.197 85.401 308.291 85.8682 309.704 85.8682C311.037 85.8682 312.119 85.3612 312.951 84.3472C313.794 83.3332 314.216 82.0002 314.216 80.3481ZM326.434 96.1221H322.623L327.066 87.0986L321.119 72.2988H325.221L328.194 80.6899C328.365 81.2026 328.513 81.7267 328.639 82.2622C328.775 82.7863 328.884 83.3218 328.963 83.8687C329.111 83.299 329.465 82.3932 330.023 81.1514L330.108 80.9463L334.107 72.2988H338.124L326.434 96.1221Z"
 											fill="white" />
 										<defs>
-											<pattern id="pattern0_167_20" patternContentUnits="objectBoundingBox" width="1" height="1">
+											<pattern id="pattern0_167_20" patternContentUnits="objectBoundingBox"
+												width="1" height="1">
 												<use xlink:href="#image0_167_20" transform="scale(0.0031348)" />
 											</pattern>
 											<image id="image0_167_20" width="319" height="319"
@@ -2051,7 +2180,8 @@ get_header();
 				<a href="#" class="app-store-hidden app-store-md:block pt-4">
 					<div class="app-store-w-full app-store-md:w-auto app-store-flex">
 						<div class="app-store-w-1/2 app-store-hidden app-store-md:block cstm-mob-img">
-							<img src="<?php echo esc_url(url: get_template_directory_uri() . '/assets/img/iPhone14%20Pro%20Deep%20Purple.svg'); ?>" alt="" class="w-100">
+							<img src="<?php echo esc_url(url: get_template_directory_uri() . '/assets/img/iPhone14%20Pro%20Deep%20Purple.svg'); ?>"
+								alt="" class="w-100">
 						</div>
 					</div>
 				</a>

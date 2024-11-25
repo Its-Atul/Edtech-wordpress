@@ -162,8 +162,10 @@ function gyanxp_scripts()
 	//bootstrap js
 	wp_enqueue_script('bootstrap-js', get_template_directory_uri() . '/assets/js/bootstrap.bundle.js');
 	
-	//  custom js
-	wp_enqueue_script('custom-js', get_template_directory_uri() . '/assets/js/custom.js');
+	// Custom JS
+wp_enqueue_script('custom-js', get_template_directory_uri() . '/assets/js/custom.js', array(), null, true);
+wp_script_add_data('custom-js', 'defer', true);
+
 
 	if (is_singular() && comments_open() && get_option('thread_comments')) {
 		wp_enqueue_script('comment-reply');
@@ -219,11 +221,72 @@ function register_navwalker(){
 }
 add_action( 'after_setup_theme', 'register_navwalker' );
 
+// Path to the top_notification customizer settings file
+$top_notification_customizer = get_template_directory() . '/inc/customizer/top_notification.php';
+
+// Check if the top_notification customizer file exists before including it
+if (file_exists($top_notification_customizer)) {
+    require $top_notification_customizer;
+} else {
+    // You can log an error, or add a fallback behavior
+    error_log('Customizer settings file not found: ' . $top_notification_customizer);
+}
+
+// Path to the top_slider customizer settings file
+$top_slider_customizer = get_template_directory() . '/inc/customizer/top-slider.php';
+
+// Check if the top_slider customizer file exists before including it
+if (file_exists($top_slider_customizer)) {
+    require $top_slider_customizer;
+} else {
+    // You can log an error, or add a fallback behavior
+    error_log('Customizer settings file not found: ' . $top_slider_customizer);
+}
+
+// Path to the featured_cards customizer settings file
+$featured_cards_customizer = get_template_directory() . '/inc/customizer/featured_cards.php';
+
+// Check if the featured_cards customizer file exists before including it
+if (file_exists($featured_cards_customizer)) {
+    require $featured_cards_customizer;
+} else {
+    // You can log an error, or add a fallback behavior
+    error_log('Customizer settings file not found: ' . $featured_cards_customizer);
+}
+
+// Path to the you_tube_section customizer settings file
+$you_tube_section_customizer = get_template_directory() . '/inc/customizer/you_tube_section.php';
+
+// Check if the you_tube_section customizer file exists before including it
+if (file_exists($you_tube_section_customizer)) {
+    require $you_tube_section_customizer;
+} else {
+    // You can log an error, or add a fallback behavior
+    error_log('Customizer settings file not found: ' . $you_tube_section_customizer);
+}
+
+
+// Path to the team_members customizer settings file
+$team_members_customizer = get_template_directory() . '/inc/customizer/team_members.php';
+
+// Check if the team_members customizer file exists before including it
+if (file_exists($team_members_customizer)) {
+    require $team_members_customizer;
+} else {
+    // You can log an error, or add a fallback behavior
+    error_log('Customizer settings file not found: ' . $team_members_customizer);
+}
 
 
 
 
+// Path to the testimonials customizer settings file
+$testimonials_customizer = get_template_directory() . '/inc/customizer/testimonials.php';
 
-
-
-
+// Check if the testimonials customizer file exists before including it
+if ( file_exists( $testimonials_customizer ) ) {
+    require_once $testimonials_customizer;
+} else {
+    // Log an error if the file doesn't exist
+    error_log( 'Customizer settings file not found: ' . $testimonials_customizer );
+}

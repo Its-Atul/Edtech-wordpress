@@ -2,7 +2,7 @@
 class Bootstrap_5_Mega_Menu_Walker extends Walker_Nav_Menu {
     public function start_lvl( &$output, $depth = 0, $args = null ) {
         if ($depth === 0 && $args->walker->has_children) {
-            $output .= '<div class="dropdown-menu menu-list p-4 w-100"><div class="row">';
+            $output .= '<div class="dropdown-menu menu-list p-4 "><div class="row">';
         } elseif ($depth === 0) {
             $output .= '<div class="dropdown-menu menu-list p-4"><div class="row">';
         }
